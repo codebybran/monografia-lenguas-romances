@@ -44,10 +44,14 @@ main{flex:1;min-width:0;padding:24px 16px 60px}
 .q{font-style:italic}
 .ref a,.page a{color:inherit;word-break:break-word}
 .note{font-size:.92em;color:var(--muted)}
-/* Portada: logo oficial de ZIU (el archivo es blanco; en papel claro se muestra en negro) */
-.cover .logo{display:block;width:260px;max-width:70%;height:auto;margin:0 auto 1.4em;filter:brightness(0)}
-:root[data-theme="dark"] .cover .logo{filter:none}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .cover .logo{filter:none}}
+/* Portada: logo oficial completo de ZIU (blanco) sobre el color oficial del sitio (#112F35, «midnight») */
+.cover .banda{background:#112F35;padding:18px 26px;margin:0 auto 1.4em;max-width:340px;border-radius:4px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.cover .logo{display:block;width:100%;height:auto;margin:0 auto}
+/* Encabezado institucional: va en el thead, que se repite en cada página impresa */
+table.hoja{width:100%;border-collapse:collapse}
+table.hoja>thead>tr>td,table.hoja>tbody>tr>td{padding:0;vertical-align:top}
+.encabezado{display:flex;align-items:center;gap:8px;padding-bottom:7px;margin-bottom:24px;border-bottom:1px solid var(--line);font:500 11px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.06em;color:var(--muted)}
+.encabezado img{width:20px;height:20px;flex:none}
 .page.cover p.dato{margin:0 0 .9em;text-align:center}
 .page.cover p.dato:last-child{margin-bottom:0}
 @media print{
@@ -55,7 +59,7 @@ main{flex:1;min-width:0;padding:24px 16px 60px}
   .page{padding:0}
   .cover{min-height:0;height:245mm;overflow:hidden}
   .page:last-child{page-break-after:auto}
-  .cover .logo{filter:brightness(0)!important}
+  .encabezado{color:#000!important;border-bottom-color:#999!important}
   .num,.label,.note{color:#000!important}.page h2{border-bottom-color:#000!important}.field{border-bottom-color:#000!important}.page a{text-decoration:none}
 }
 </style>
@@ -95,7 +99,7 @@ main{flex:1;min-width:0;padding:24px 16px 60px}
   <!-- PORTADA -->
   <section class="page cover" id="portada">
     <div>
-      <img class="logo" src="img/logo-ziu.svg" alt="Logo de Zion International University" width="250" height="60">
+      <div class="banda"><img class="logo" src="img/logo-ziu.svg" alt="Logo de Zion International University" width="250" height="60"></div>
       <div class="inst">Zion International University (ZIU)</div>
     </div>
     <div>
@@ -116,6 +120,7 @@ main{flex:1;min-width:0;padding:24px 16px 60px}
 
   <!-- 1 a 5 -->
   <section class="page" id="titulo">
+    <table class="hoja"><thead><tr><td><div class="encabezado"><img src="img/emblema-ziu.svg" alt="" width="20" height="20"><span>Zion International University</span></div></td></tr></thead><tbody><tr><td>
     <h2><span class="num">1.</span>Título provisional</h2>
     <p>El desafío del estudio de las lenguas romances en simultáneo.</p>
 
@@ -134,10 +139,12 @@ main{flex:1;min-width:0;padding:24px 16px 60px}
       <li>Comparar las manifestaciones de transferencia negativa y falsos cognados que afectan la producción oral y escrita en estudiantes universitarios.</li>
       <li>Sintetizar las estrategias didácticas y pedagógicas propuestas en la literatura para mitigar la confusión lingüística en el estudio paralelo de lenguas romances.</li>
     </ol>
+    </td></tr></tbody></table>
   </section>
 
   <!-- 6. ESTADO DEL ARTE -->
   <section class="page" id="estado-arte">
+    <table class="hoja"><thead><tr><td><div class="encabezado"><img src="img/emblema-ziu.svg" alt="" width="20" height="20"><span>Zion International University</span></div></td></tr></thead><tbody><tr><td>
     <h2><span class="num">6.</span>Estado del arte preliminar</h2>
 
     <h3 id="ea1"><span class="num">6.1</span>Interferencia lingüística y falsos amigos en el aprendizaje simultáneo de lenguas romances</h3>
@@ -157,10 +164,12 @@ main{flex:1;min-width:0;padding:24px 16px 60px}
     <p>Silva et al. (2024) siguen un enfoque exploratorio y autoetnográfico: examinan cómo participó una de las autoras en el proyecto Romanofonia y Cinema 6, que reunió a participantes de Francia, España e Italia con estudiantes de Brasil. Según sus conclusiones, cuando cada persona se expresa en su propia lengua y usa estrategias de intercomprensión para entender a las demás, el grupo gana en inclusión y en aprecio por la variedad de lenguas y culturas. Las autoras consideran además que este enfoque sirve tanto para el desarrollo sociocultural como para enseñar y aprender idiomas (Silva et al., 2024).</p>
     <p>En el ámbito universitario europeo, Calvo del Olmo et al. (2022) relatan una formación en intercomprensión entre lenguas románicas ofrecida en junio de 2021 en la Université Savoie Mont Blanc (Chambéry, Francia), miembro del consorcio Unita. Estaba dirigida a participantes de perfiles variados y sin formación en lingüística. La formación presentaba primero qué es la intercomprensión y qué es el repertorio lingüístico de cada persona; luego trabajaba la comprensión de textos escritos y orales y, por último, la interacción. Para el equipo autor, este tipo de actividad amplía la capacidad comunicativa de la comunidad universitaria y es una forma de defender el plurilingüismo (p. 454).</p>
     <p>Estas propuestas aprovechan de forma deliberada la afinidad entre lenguas, sobre todo para la comprensión. Queda por examinar en qué medida también ayudan a reducir los errores de producción descritos en los apartados 6.1 y 6.2.</p>
+    </td></tr></tbody></table>
   </section>
 
   <!-- 7. MARCO TEÓRICO -->
   <section class="page" id="marco-teorico">
+    <table class="hoja"><thead><tr><td><div class="encabezado"><img src="img/emblema-ziu.svg" alt="" width="20" height="20"><span>Zion International University</span></div></td></tr></thead><tbody><tr><td>
     <h2><span class="num">7.</span>Esquema del marco teórico</h2>
 
     <h3 id="mt1"><span class="num">7.1</span>Teoría de las familias lingüísticas y lingüística comparada (lenguas romances)</h3>
@@ -187,10 +196,12 @@ main{flex:1;min-width:0;padding:24px 16px 60px}
       <li><strong>Necesidad de investigación.</strong> Mavrou (2017) concluye que la investigación sobre segundas lenguas todavía tiene que estudiar a fondo esta relación y elaborar modelos que la expliquen (p. 178).</li>
       <li><strong>Vacío detectado.</strong> En esta fase no se ha encontrado una fuente verificada que estudie la memoria de trabajo en el aprendizaje simultáneo de varias lenguas romances. Este subtítulo deberá completarse en la siguiente etapa de la revisión.</li>
     </ul>
+    </td></tr></tbody></table>
   </section>
 
   <!-- 8. MARCO CONCEPTUAL -->
   <section class="page" id="marco-conceptual">
+    <table class="hoja"><thead><tr><td><div class="encabezado"><img src="img/emblema-ziu.svg" alt="" width="20" height="20"><span>Zion International University</span></div></td></tr></thead><tbody><tr><td>
     <h2><span class="num">8.</span>Esquema del marco conceptual</h2>
 
     <h3 id="mc1"><span class="num">8.1</span>Interferencia</h3>
@@ -209,10 +220,12 @@ main{flex:1;min-width:0;padding:24px 16px 60px}
 
     <h3 id="mc5"><span class="num">8.5</span>Intercomprensión</h3>
     <p>Silva et al. (2024) presentan la intercomprensión como un enfoque plural de enseñanza y aprendizaje que favorece la competencia plurilingüe. Con él, el estudiante descubre que su lengua materna, junto con lo que ha vivido a través de ella, le facilita el acceso a otras lenguas emparentadas, como sucede en la familia romance.</p>
+    </td></tr></tbody></table>
   </section>
 
   <!-- BIBLIOGRAFÍA -->
   <section class="page" id="referencias">
+    <table class="hoja"><thead><tr><td><div class="encabezado"><img src="img/emblema-ziu.svg" alt="" width="20" height="20"><span>Zion International University</span></div></td></tr></thead><tbody><tr><td>
     <h2>Bibliografía preliminar</h2>
     <div class="ref">Briceño Nuñez, C. E. (2024). Interferencias lingüísticas en el aprendizaje de portugués como segunda lengua: Un estudio exploratorio con hablantes de español. <em>Revista Científica Ciencia y Tecnología</em>, <em>24</em>(43). <a href="https://doi.org/10.47189/rcct.v24i43.687">https://doi.org/10.47189/rcct.v24i43.687</a></div>
     <div class="ref">Calvo del Olmo, F. J., Fernandes Vailatti, T., y De Fornel, T. (2022). A intercompreensão como chave para a cooperação acadêmica do consórcio Unita: Uma experiência formativa [La intercomprensión como llave para la cooperación académica del consorcio Unita: Una experiencia formativa]. <em>Revista X</em>, <em>17</em>(2), 453–482. <a href="https://doi.org/10.5380/rvx.v17i2.83763">https://doi.org/10.5380/rvx.v17i2.83763</a></div>
@@ -228,6 +241,7 @@ main{flex:1;min-width:0;padding:24px 16px 60px}
     <div class="ref">Silva, I. K. B. da, Erazo Muñoz, Á. M., y Silva, M. R. S. da. (2024). La intercomprensión entre lenguas románicas: Un camino al desarrollo sociocultural. <em>Revista Letras Raras</em>, <em>13</em>(3), Artículo e-3056. <a href="https://doi.org/10.5281/zenodo.12786194">https://doi.org/10.5281/zenodo.12786194</a></div>
     <div class="ref">Sotolongo Oviedo, L., y Helguera Veiga, M. G. (2022). Interferencias léxicas del portugués en el español. <em>Revista Márgenes</em>, <em>10</em>(3), 113–132. <a href="https://revistas.uniss.edu.cu/index.php/margenes/article/view/1555">https://revistas.uniss.edu.cu/index.php/margenes/article/view/1555</a></div>
     <p class="note" style="margin-top:1.4em">Nota: Rothman (2011) se cita como fuente secundaria a través de Musto (2018). Según APA 7, solo la fuente consultada (Musto, 2018) figura en la lista de referencias.</p>
+    </td></tr></tbody></table>
   </section>
 
 </main>
