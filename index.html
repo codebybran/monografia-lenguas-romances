@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lenguas romances en simultáneo</title>
+<meta name="description" content="Monografía (Zion International University): El desafío del estudio de las lenguas romances en simultáneo. Normas APA 7.">
+<style>
+:root{--bg:#eceae4;--paper:#fff;--ink:#1d1d1f;--muted:#6b6b70;--accent:#7a1f2b;--line:#d9d6cd;--side:#f7f6f2;box-sizing:border-box}
+*,*:before,*:after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+.layout{display:flex;min-height:100vh}
+aside{width:270px;flex:none;background:var(--side);border-right:1px solid var(--line);padding:18px 14px;position:sticky;top:0;height:100vh;overflow:auto}
+aside h1{font:600 12px/1 system-ui;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:0 0 14px}
+#nav a{display:block;padding:4px 8px;color:var(--ink);text-decoration:none;border-radius:4px;font-size:13px}
+#nav a:hover{background:var(--line)}
+#nav a.l2{padding-left:22px;color:var(--muted)}
+.tools{margin-top:16px;display:flex;flex-direction:column;gap:6px}
+button{font:inherit;font-size:13px;padding:6px 10px;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:5px;cursor:pointer}
+button:hover{border-color:var(--accent)}
+main{flex:1;min-width:0;padding:24px 16px 60px}
+.page{max-width:820px;margin:0 auto 22px;background:var(--paper);padding:64px 72px;border:1px solid var(--line);box-shadow:0 2px 10px rgba(0,0,0,.07);font:12pt/1.6 Georgia,"Times New Roman",serif}
+.page h2,.page h3{font-family:Georgia,"Times New Roman",serif;margin:0 0 .8em}
+.page h2{font-size:1.5em;border-bottom:2px solid var(--accent);padding-bottom:.25em}
+.page h3{font-size:1.2em;margin-top:1.6em}
+.num{color:var(--accent);margin-right:.4em}
+.cover{text-align:center;min-height:900px;display:flex;flex-direction:column;justify-content:space-between}
+.cover .inst{font-weight:bold;text-transform:uppercase;letter-spacing:.05em}
+.cover .title{font-size:1.7em;font-weight:bold;margin:2.5em 0}
+.label{font:600 11px/1 system-ui;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:2px}
+.ref{padding-left:2em;text-indent:-2em;margin-bottom:.6em}
+@media(max-width:860px){.layout{display:block}aside{position:static;width:auto;height:auto;border-right:0;border-bottom:1px solid var(--line)}.page{padding:32px 22px}.cover{min-height:0;gap:2em}}
+@media print{aside{display:none!important}body,main{background:#fff;padding:0}.page{box-shadow:none;border:0;margin:0;page-break-after:always;max-width:none}}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17171a;--paper:#222226;--ink:#ececee;--muted:#9a9aa2;--accent:#d98a94;--line:#3a3a40;--side:#1c1c1f}}
+:root[data-theme="dark"]{--bg:#17171a;--paper:#222226;--ink:#ececee;--muted:#9a9aa2;--accent:#d98a94;--line:#3a3a40;--side:#1c1c1f}
+@media print{.page{background:#fff!important;color:#000!important}.page h2,.page h3{color:#000!important}}
+/* Complementos del documento (mismos tokens del diseño de referencia) */
+.page p{text-align:justify;hyphens:auto;margin:0 0 .9em}
+.page ol,.page ul{margin:0 0 .9em;padding-left:1.6em}
+.page li{margin-bottom:.35em}
+.page h2.sec{margin-top:1.6em}
+.field{display:inline-block;min-width:16em;border-bottom:1px solid var(--ink);min-height:1.3em}
+.q{font-style:italic}
+.ref a,.page a{color:inherit;word-break:break-word}
+.note{font-size:.92em;color:var(--muted)}
+/* Portada: logo oficial de ZIU (el archivo es blanco; en papel claro se muestra en negro) */
+.cover .logo{display:block;width:260px;max-width:70%;height:auto;margin:0 auto 1.4em;filter:brightness(0)}
+:root[data-theme="dark"] .cover .logo{filter:none}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .cover .logo{filter:none}}
+.page.cover p.dato{margin:0 0 .9em;text-align:center}
+.page.cover p.dato:last-child{margin-bottom:0}
+@media print{
+  @page{size:A4;margin:18mm 20mm}
+  .page{padding:0}
+  .cover{min-height:0;height:245mm;overflow:hidden}
+  .page:last-child{page-break-after:auto}
+  .cover .logo{filter:brightness(0)!important}
+  .num,.label,.note{color:#000!important}.page h2{border-bottom-color:#000!important}.field{border-bottom-color:#000!important}.page a{text-decoration:none}
+}
+</style>
+</head>
+<body>
+<div class="layout">
+<aside>
+  <h1>Monografía · ZIU</h1>
+  <nav id="nav">
+    <a href="#portada">Portada</a>
+    <a href="#titulo">1. Título provisional</a>
+    <a href="#problema">2. Planteamiento del problema</a>
+    <a href="#pregunta">3. Pregunta de investigación</a>
+    <a href="#objetivo-general">4. Objetivo general</a>
+    <a href="#objetivos-especificos">5. Objetivos específicos</a>
+    <a href="#estado-arte">6. Estado del arte preliminar</a>
+    <a class="l2" href="#ea1">6.1 Interferencia y falsos amigos</a>
+    <a class="l2" href="#ea2">6.2 Transferencia negativa e interlengua</a>
+    <a class="l2" href="#ea3">6.3 Estrategias e intercomprensión</a>
+    <a href="#marco-teorico">7. Esquema del marco teórico</a>
+    <a class="l2" href="#mt1">7.1 Familias lingüísticas</a>
+    <a class="l2" href="#mt2">7.2 Adquisición L2/L3</a>
+    <a class="l2" href="#mt3">7.3 Procesos neurocognitivos</a>
+    <a href="#marco-conceptual">8. Esquema del marco conceptual</a>
+    <a class="l2" href="#mc1">8.1 Interferencia</a>
+    <a class="l2" href="#mc2">8.2 Transferencia negativa</a>
+    <a class="l2" href="#mc3">8.3 Interlengua</a>
+    <a class="l2" href="#mc4">8.4 Falsos cognados</a>
+    <a class="l2" href="#mc5">8.5 Intercomprensión</a>
+    <a href="#referencias">Bibliografía preliminar</a>
+  </nav>
+  <div class="tools"><button id="btn-theme" type="button">Cambiar tema</button>
+  <button type="button" onclick="window.print()">Descargar PDF</button></div>
+</aside>
+<main>
+
+  <!-- PORTADA -->
+  <section class="page cover" id="portada">
+    <div>
+      <img class="logo" src="img/logo-ziu.svg" alt="Logo de Zion International University" width="250" height="60">
+      <div class="inst">Zion International University (ZIU)</div>
+    </div>
+    <div>
+      <p class="dato"><span class="label">Carrera</span>Idiomas y Lenguas Bíblicas</p>
+      <p class="dato"><span class="label">Materia</span>Metodologías de la Investigación 1</p>
+    </div>
+    <div class="title">El desafío del estudio de las lenguas romances en simultáneo</div>
+    <div>
+      <p class="dato"><span class="label">Estudiante</span>Juan David Leighton Martínez</p>
+      <p class="dato"><span class="label">Cédula</span>1-114-832-415</p>
+      <p class="dato"><span class="label">Profesora</span>Nathaly Aldana</p>
+    </div>
+    <div>
+      <p class="dato"><span class="label">País</span>Colombia (modalidad virtual)</p>
+      <p class="dato"><span class="label">Año</span>2026</p>
+    </div>
+  </section>
+
+  <!-- 1 a 5 -->
+  <section class="page" id="titulo">
+    <h2><span class="num">1.</span>Título provisional</h2>
+    <p>El desafío del estudio de las lenguas romances en simultáneo.</p>
+
+    <h2 id="problema" class="sec"><span class="num">2.</span>Planteamiento del problema</h2>
+    <p>El estudio simultáneo de lenguas romances (como el francés, italiano, portugués y español) presenta retos singulares debido a su cercanía genética y lingüística. Aunque la afinidad estructural y léxica facilita la comprensión rápida, también genera fenómenos de interferencia lingüística, confusión interléxica, transferencia negativa e interlengua inestable. La literatura científica evidencia que los estudiantes universitarios enfrentan dificultades para mantener la separación fonológica, morfosintáctica y léxica entre idiomas afines aprendidos al mismo tiempo. A través de una revisión de carácter documental, esta investigación busca consolidar y analizar los hallazgos académicos sobre dichos desafíos para comprender los factores que inciden en el aprendizaje paralelo de lenguas neolatinas.</p>
+
+    <h2 id="pregunta" class="sec"><span class="num">3.</span>Pregunta de investigación</h2>
+    <p>¿Cuáles son los principales desafíos lingüísticos reportados en la literatura académica respecto al estudio simultáneo de lenguas romances en estudiantes universitarios?</p>
+
+    <h2 id="objetivo-general" class="sec"><span class="num">4.</span>Objetivo general</h2>
+    <p>Analizar la literatura científica acumulada sobre los desafíos lingüísticos del estudio simultáneo de lenguas romances en estudiantes universitarios, con el fin de caracterizar los principales fenómenos de interferencia e interlengua mediante una revisión documental.</p>
+
+    <h2 id="objetivos-especificos" class="sec"><span class="num">5.</span>Objetivos específicos</h2>
+    <ol>
+      <li>Identificar las principales interferencias lingüísticas (fonéticas, léxicas y sintácticas) documentadas en el aprendizaje simultáneo de lenguas romances.</li>
+      <li>Comparar las manifestaciones de transferencia negativa y falsos cognados que afectan la producción oral y escrita en estudiantes universitarios.</li>
+      <li>Sintetizar las estrategias didácticas y pedagógicas propuestas en la literatura para mitigar la confusión lingüística en el estudio paralelo de lenguas romances.</li>
+    </ol>
+  </section>
+
+  <!-- 6. ESTADO DEL ARTE -->
+  <section class="page" id="estado-arte">
+    <h2><span class="num">6.</span>Estado del arte preliminar</h2>
+
+    <h3 id="ea1"><span class="num">6.1</span>Interferencia lingüística y falsos amigos en el aprendizaje simultáneo de lenguas romances</h3>
+    <p>Para Martín Gascueña y Sanmarco Bande (2020), el parecido entre el español y el italiano permite al aprendiz apoyarse en su lengua materna y avanzar más deprisa. El inconveniente surge al comienzo: como todo le resulta conocido, tiende a pasar por alto lo que es propio de la otra lengua y deja de advertir en qué se diferencian las dos (p. 330). Las autoras sitúan los falsos amigos léxicos entre las mayores dificultades de quien estudia un idioma cercano. Indican también que los diccionarios y otros recursos lexicográficos ya los recogen, aunque cada obra lo hace con criterios propios (Martín Gascueña y Sanmarco Bande, 2020, p. 331).</p>
+    <p>Díaz Ferrero (2019) no reduce el falso amigo a una diferencia de significado. Lo entiende como cualquier palabra o expresión extranjera que se parece a una de la lengua propia y esconde una diferencia que el estudiante no detecta y que lo lleva a equivocarse. A partir del tipo de error, propone cinco clases: de acentuación (prosódicos), de género, número o construcción (morfológicos y sintácticos), de escritura y tipografía (ortográficos y ortotipográficos), de sentido (semánticos) y de uso (pragmáticos) (pp. 486–487). Su trabajo nace de una actividad de la asignatura de Traducción portugués-español de la Universidad de Granada, en la que se revisaron noticias digitales en español traducidas del portugués (p. 486). Los casos analizados muestran que confundir un falso amigo semántico puede alterar por completo el sentido de una noticia. Como causas, la autora señala la prisa propia del periodismo, el conocimiento insuficiente del vocabulario y un exceso de confianza: el portugués parece tan fácil que el traductor cree dominarlo más de lo que en realidad lo domina (Díaz Ferrero, 2019, p. 506).</p>
+    <p>La misma dificultad aparece con otras combinaciones de lenguas. Sotolongo Oviedo y Helguera Veiga (2022) revisaron 225 redacciones de 38 estudiantes angolanos de primer año de español para extranjeros en la Universidad Central «Marta Abreu» de Las Villas (p. 116). Los errores ligados a falsos amigos afectaban a sustantivos, adjetivos, adverbios y verbos (p. 114). Los tres tipos más repetidos fueron adaptar al español una palabra portuguesa, emplear sin cambios la voz portuguesa y alterar la grafía de la palabra (Sotolongo Oviedo y Helguera Veiga, 2022, p. 131). En el caso de estudiantes rumanos que empiezan a aprender español, Creţu (2018) explica que el origen latino común de las lenguas romances lleva a emparejar palabras de forma parecida aunque signifiquen cosas distintas, como el rumano <span class="q">rană</span> (‘herida’) y el español <span class="q">rana</span> (pp. 432–433). Entre los errores más frecuentes del corpus figuran la omisión de la <span class="q">h</span>, que en español no se pronuncia, y la confusión entre <span class="q">ser</span> y <span class="q">estar</span>, dos verbos que en rumano corresponden a uno solo, <span class="q">a fi</span> (Creţu, 2018, pp. 435–436).</p>
+    <p>En conjunto, estos trabajos coinciden en que la semejanza formal entre lenguas romances facilita el aprendizaje y, a la vez, es una fuente de errores. Todos analizan pares de lenguas (español con italiano, portugués o rumano), no el estudio de tres o más lenguas romances a la vez. Esta es una limitación que la revisión deberá tener en cuenta.</p>
+
+    <h3 id="ea2"><span class="num">6.2</span>Fenómenos de transferencia negativa e interlengua en estudiantes de lenguas neolatinas</h3>
+    <p>Díaz Ferrero (2017) entrevistó a los 43 estudiantes de portugués del Grado de Traducción e Interpretación de la Universidad de Granada, repartidos en tres niveles. Los resultados muestran que estos estudiantes calculaban mal la separación entre el portugués y el español: al principio apenas notaban diferencias y solo las percibían a medida que dominaban mejor la lengua. Este error de apreciación puede propiciar transferencias negativas al traducir (p. 15). Para la autora, el parecido hace que la primera etapa sea rápida y que el estudiante se muestre muy optimista. De ahí su conclusión: “cuanto menor es la percepción de distancia, mayor es el grado de confianza y mayor es el riesgo de interferencia” (Díaz Ferrero, 2017, p. 34).</p>
+    <p>Longobardi (2024) analizó 184 ejercicios de gramática contrastiva, planteados como traducciones con fines didácticos del italiano al español, que resolvieron estudiantes italianos de tercer año de la carrera de Lenguas Extranjeras. La mayoría tenía un nivel de español intermedio entre B2 y C1, y todos estudiaban, además del español, al menos otra lengua extranjera (p. 140). El trabajo parte de que buena parte de las dificultades de este alumnado nace justamente de la cercanía entre los dos idiomas: apoyarse en la lengua materna suele ayudar, pero conduce a error cuando el parecido entre las estructuras es solo superficial (Longobardi, 2024, p. 138). Según los resultados, incluso estudiantes que en teoría deberían tener ya un nivel C1 siguen fallando en los usos del condicional que el italiano no comparte con el español. El estudio lo atribuye a la influencia de la lengua materna y advierte que esos errores pueden fosilizarse (Longobardi, 2024, p. 146).</p>
+    <p>Con un perfil parecido al de Díaz Ferrero (2017), el de hispanohablantes que aprenden portugués, Briceño Nuñez (2024) aplicó un cuestionario y entrevistas a 50 personas de entre 18 y 38 años, reclutadas en centros educativos y escuelas de idiomas; el estudio no precisa si eran universitarias. De las cinco categorías analizadas, la que más pesó fue la influencia del español como lengua materna; en segundo y tercer lugar quedaron los falsos amigos y los contrastes de gramática, y también se registraron problemas de pronunciación y de tipo cultural. El propio trabajo reconoce que la muestra es pequeña y que no representa a todos los hispanohablantes que estudian portugués (Briceño Nuñez, 2024).</p>
+    <p>Los tres estudios muestran que la transferencia negativa persiste más allá de los niveles iniciales. También muestran que en ella influyen tanto factores lingüísticos como la forma en que el estudiante percibe la cercanía entre las lenguas.</p>
+
+    <h3 id="ea3"><span class="num">6.3</span>Estrategias metodológicas y de intercomprensión para la enseñanza paralela de lenguas afines</h3>
+    <p>Carullo y Torre (2009) describen InterRom, un material creado en la Facultad de Lenguas de la Universidad Nacional de Córdoba (Argentina) para que adultos universitarios hispanohablantes aprendan a leer en francés, italiano y portugués al mismo tiempo (p. 81). El material se apoya en tres ideas. La primera es que se puede aprender a entender textos escritos sin trabajar a la vez la comprensión oral ni la expresión. La segunda, que los hablantes de lenguas nacidas de un tronco común pueden llegar a entenderse. La tercera, que un hispanohablante sabe más de lo que cree sobre otras lenguas romances, aunque nunca las haya estudiado (p. 83). Sobre esa base, el estudiante contrasta cada una de las tres lenguas con la suya para asimilar a la vez su gramática, su vocabulario y sus significados (Carullo y Torre, 2009, p. 83).</p>
+    <p>Silva et al. (2024) siguen un enfoque exploratorio y autoetnográfico: examinan cómo participó una de las autoras en el proyecto Romanofonia y Cinema 6, que reunió a participantes de Francia, España e Italia con estudiantes de Brasil. Según sus conclusiones, cuando cada persona se expresa en su propia lengua y usa estrategias de intercomprensión para entender a las demás, el grupo gana en inclusión y en aprecio por la variedad de lenguas y culturas. Las autoras consideran además que este enfoque sirve tanto para el desarrollo sociocultural como para enseñar y aprender idiomas (Silva et al., 2024).</p>
+    <p>En el ámbito universitario europeo, Calvo del Olmo et al. (2022) relatan una formación en intercomprensión entre lenguas románicas ofrecida en junio de 2021 en la Université Savoie Mont Blanc (Chambéry, Francia), miembro del consorcio Unita. Estaba dirigida a participantes de perfiles variados y sin formación en lingüística. La formación presentaba primero qué es la intercomprensión y qué es el repertorio lingüístico de cada persona; luego trabajaba la comprensión de textos escritos y orales y, por último, la interacción. Para el equipo autor, este tipo de actividad amplía la capacidad comunicativa de la comunidad universitaria y es una forma de defender el plurilingüismo (p. 454).</p>
+    <p>Estas propuestas aprovechan de forma deliberada la afinidad entre lenguas, sobre todo para la comprensión. Queda por examinar en qué medida también ayudan a reducir los errores de producción descritos en los apartados 6.1 y 6.2.</p>
+  </section>
+
+  <!-- 7. MARCO TEÓRICO -->
+  <section class="page" id="marco-teorico">
+    <h2><span class="num">7.</span>Esquema del marco teórico</h2>
+
+    <h3 id="mt1"><span class="num">7.1</span>Teoría de las familias lingüísticas y lingüística comparada (lenguas romances)</h3>
+    <ul>
+      <li><strong>Problema de la clasificación.</strong> Desde el nacimiento de la lingüística románica como disciplina, decidir cómo se agrupan las lenguas romances es una cuestión central que sigue abierta (Munteanu Colán, 2007, p. 245).</li>
+      <li><strong>Tres vías de comparación.</strong> Para compararlas se han seguido tres caminos: el histórico o genético, que estudia el origen común y su evolución en el tiempo; el areal, que atiende a la cercanía geográfica; y el tipológico, que contrasta estructuras sin tener en cuenta la época ni el lugar (Munteanu Colán, 2007, pp. 245–246).</li>
+      <li><strong>Léxico patrimonial común.</strong> Ninguna de las clasificaciones propuestas ha logrado aceptación general (Munteanu Colán, 2007, p. 246). Como alternativa, el artículo propone clasificarlas a partir de las palabras heredadas directamente del latín. Son pocas, pero nombran la vida diaria y sirven para construir las frases, de modo que forman el centro del vocabulario de cada lengua y explican buena parte de sus parecidos (Munteanu Colán, 2007, p. 245).</li>
+      <li><strong>Relevancia para la monografía.</strong> Este marco permite explicar el origen del parecido entre el español, el francés, el italiano y el portugués, que es la base de los fenómenos de interferencia descritos en el estado del arte.</li>
+    </ul>
+
+    <h3 id="mt2"><span class="num">7.2</span>Teorías de adquisición de segundas y terceras lenguas (L2/L3) y transferencia lingüística</h3>
+    <ul>
+      <li><strong>Especificidad de la L3.</strong> Aprender una tercera lengua no equivale a aprender una segunda, porque la segunda lengua ya conocida puede pesar mucho en el proceso (Musto, 2018, p. 2).</li>
+      <li><strong>Factores de la transferencia.</strong> Entre las variables que más influyen en la transferencia figuran el nivel alcanzado en cada lengua, el contexto de aprendizaje, el lugar que ocupa la L2, la tipología de las lenguas, su parentesco y la psicotipología (Musto, 2018, p. 5). Este último término alude a la idea que se forma el estudiante de cuánto se parecen las lenguas entre sí (Díaz Ferrero, 2017, p. 18).</li>
+      <li><strong>Modelo de Preponderancia Tipológica.</strong> Según este modelo, lo que más pesa al adquirir una L3 son los factores tipológicos y psicotipológicos (Rothman, 2011, como se citó en Musto, 2018).</li>
+      <li><strong>Evidencia en lenguas romances, con un alcance limitado.</strong> El estudio de Musto (2018) se limita a cómo adquieren los artículos del español como L3 estudiantes universitarios italianos principiantes que tienen el inglés como L2. Sus participantes recurrieron tanto al italiano como al inglés, de modo que la lengua materna no tuvo prioridad; incluso cuando la estructura italiana coincidía con la española, hubo quien eligió la opción del inglés. El autor considera estos resultados compatibles con el modelo de Rothman (p. 8). También atribuye un papel destacado al parentesco y a los prejuicios tipológicos, que llevan a la hipercorrección, y reconoce que aún no puede determinarse con seguridad qué factores pesan más (pp. 8–9).</li>
+      <li><strong>Relación con la transferencia negativa.</strong> Este marco se articula con el concepto de transferencia negativa definido en el apartado 8.2.</li>
+    </ul>
+
+    <h3 id="mt3"><span class="num">7.3</span>Procesos neurocognitivos y memoria de trabajo en el aprendizaje paralelo de idiomas</h3>
+    <ul>
+      <li><strong>Memoria operativa.</strong> Es el sistema que retiene por un momento la información que llega de distintas fuentes y opera con ella mientras se prepara lo que se va a decir o escribir (Mavrou, 2017, p. 171).</li>
+      <li><strong>Evidencia no concluyente en L2.</strong> Las investigaciones que relacionan la memoria operativa con la escritura en una segunda lengua no han llegado a resultados firmes. Además, cuesta compararlas: miden la memoria con pruebas distintas, trabajan con participantes de perfiles muy diversos y, en su mayoría, estudian el inglés como lengua meta (Mavrou, 2017, p. 177).</li>
+      <li><strong>Necesidad de investigación.</strong> Mavrou (2017) concluye que la investigación sobre segundas lenguas todavía tiene que estudiar a fondo esta relación y elaborar modelos que la expliquen (p. 178).</li>
+      <li><strong>Vacío detectado.</strong> En esta fase no se ha encontrado una fuente verificada que estudie la memoria de trabajo en el aprendizaje simultáneo de varias lenguas romances. Este subtítulo deberá completarse en la siguiente etapa de la revisión.</li>
+    </ul>
+  </section>
+
+  <!-- 8. MARCO CONCEPTUAL -->
+  <section class="page" id="marco-conceptual">
+    <h2><span class="num">8.</span>Esquema del marco conceptual</h2>
+
+    <h3 id="mc1"><span class="num">8.1</span>Interferencia</h3>
+    <p>Sotolongo Oviedo y Helguera Veiga (2022) advierten que, entre lenguas próximas, <em>transferencia</em> e <em>interferencia</em> se usan a veces como sinónimos. Reconocen además que no existe una definición de interferencia en la que todos coincidan, porque cada investigador parte de criterios propios. Lo más habitual, según su revisión, es ordenar las interferencias por el plano de la lengua en que se producen: fónico, morfológico, léxico o sintáctico (p. 117).</p>
+
+    <h3 id="mc2"><span class="num">8.2</span>Transferencia negativa</h3>
+    <p>Díaz Ferrero (2017) distingue dos resultados posibles cuando se pasan rasgos de un idioma a otro. Si el traslado funciona, se habla de transferencia positiva; en cambio, “cuando los elementos transferidos dan lugar a errores se denomina transferencia negativa o interferencia” (p. 18). La autora añade que la transferencia puede darse en cualquier plano de la lengua, del fonético al pragmático, y que en ella influyen tanto las propias lenguas como la psicología del estudiante (Díaz Ferrero, 2017, p. 18).</p>
+
+    <h3 id="mc3"><span class="num">8.3</span>Interlengua</h3>
+    <p>Según Creţu (2018), “la interlengua es un sistema lingüístico cognitivo, específico, de una lengua no materna, es decir el que posee un hablante no nativo” (p. 432). Su estudio permite conocer qué procesos mentales pone en marcha quien aprende un idioma nuevo (Creţu, 2018, p. 432).</p>
+
+    <h3 id="mc4"><span class="num">8.4</span>Falsos cognados</h3>
+    <p>En la literatura revisada, <em>falso cognado</em> y <em>falso amigo</em> están emparentados, pero no significan exactamente lo mismo. Martín Gascueña y Sanmarco Bande (2020) definen el falso amigo como “la interferencia lingüística entre dos lenguas, generada por una semejanza formal de términos o expresiones cuyo significado es total o parcialmente diferente” (p. 331). Esta definición se apoya en la forma y el significado, no en el origen de las palabras.</p>
+    <p>Sotolongo Oviedo y Helguera Veiga (2022) añaden el criterio etimológico. En su artículo, los falsos amigos se presentan como voces cognadas: comparten el mismo origen, pero su forma o su significado cambiaron de una lengua a otra (pp. 116–117). Los falsos cognados, en cambio, son palabras de dos idiomas que se parecen en la forma o en el significado aunque no procedan de la misma raíz (p. 117). La frontera, sin embargo, no siempre se mantiene: el mismo artículo habla de interferencias relacionadas con los “falsos amigos o cognados” (p. 114).</p>
+    <p>En esta monografía, <em>falso cognado</em> se usa en el sentido estricto que recogen Sotolongo Oviedo y Helguera Veiga (2022): palabras parecidas que no tienen un origen común. <em>Falso amigo</em> se reserva para cualquier semejanza formal engañosa, haya o no parentesco etimológico, como en la definición de Martín Gascueña y Sanmarco Bande (2020). Para el estudiante, ambos producen el mismo tipo de error: atribuir a una palabra extranjera el significado de otra parecida de su lengua.</p>
+
+    <h3 id="mc5"><span class="num">8.5</span>Intercomprensión</h3>
+    <p>Silva et al. (2024) presentan la intercomprensión como un enfoque plural de enseñanza y aprendizaje que favorece la competencia plurilingüe. Con él, el estudiante descubre que su lengua materna, junto con lo que ha vivido a través de ella, le facilita el acceso a otras lenguas emparentadas, como sucede en la familia romance.</p>
+  </section>
+
+  <!-- BIBLIOGRAFÍA -->
+  <section class="page" id="referencias">
+    <h2>Bibliografía preliminar</h2>
+    <div class="ref">Briceño Nuñez, C. E. (2024). Interferencias lingüísticas en el aprendizaje de portugués como segunda lengua: Un estudio exploratorio con hablantes de español. <em>Revista Científica Ciencia y Tecnología</em>, <em>24</em>(43). <a href="https://doi.org/10.47189/rcct.v24i43.687">https://doi.org/10.47189/rcct.v24i43.687</a></div>
+    <div class="ref">Calvo del Olmo, F. J., Fernandes Vailatti, T., y De Fornel, T. (2022). A intercompreensão como chave para a cooperação acadêmica do consórcio Unita: Uma experiência formativa [La intercomprensión como llave para la cooperación académica del consorcio Unita: Una experiencia formativa]. <em>Revista X</em>, <em>17</em>(2), 453–482. <a href="https://doi.org/10.5380/rvx.v17i2.83763">https://doi.org/10.5380/rvx.v17i2.83763</a></div>
+    <div class="ref">Carullo, A. M., y Torre, M. L. (2009). InterRom: Un outil didactique pour l’apprentissage de l’intercompréhension en langues romanes [InterRom: Un dispositivo didáctico para la intercomprensión en lenguas romances]. <em>Synergies Chili</em>, (5), 71–89. <a href="https://www.gerflint.fr/Base/Chili5/carullo.pdf">https://www.gerflint.fr/Base/Chili5/carullo.pdf</a></div>
+    <div class="ref">Creţu, R. M. (2018). Entre la norma y el uso: Errores frecuentes en español en los alumnos rumanos. <em>Quaestiones Romanicae</em>, <em>VI</em>, 432–439. <a href="https://www.diacronia.ro/indexing/details/A28967">https://www.diacronia.ro/indexing/details/A28967</a></div>
+    <div class="ref">Díaz Ferrero, A. M. (2017). Percepción de distancia lingüística en la adquisición de la lengua portuguesa por hispanohablantes. <em>Horizontes de Linguística Aplicada</em>, <em>16</em>(1), 15–40. <a href="https://doi.org/10.26512/rhla.v16i1.1485">https://doi.org/10.26512/rhla.v16i1.1485</a></div>
+    <div class="ref">Díaz Ferrero, A. M. (2019). Un despiste en la traducción. Interferencias entre la lengua portuguesa y española en la prensa digital. <em>Domínios de Lingu@gem</em>, <em>13</em>(2), 485–510. <a href="https://doi.org/10.14393/DL38-v13n2a2019-3">https://doi.org/10.14393/DL38-v13n2a2019-3</a></div>
+    <div class="ref">Longobardi, S. (2024). El condicional en la interlengua de estudiantes italófonos de ELE. <em>Hesperia. Anuario de Filología Hispánica</em>, <em>XXVII</em>(2), 137–150. <a href="https://doi.org/10.35869/hafh.v27i2.5846">https://doi.org/10.35869/hafh.v27i2.5846</a></div>
+    <div class="ref">Martín Gascueña, R., y Sanmarco Bande, M. T. (2020). Falsos amigos léxicos y recursos lexicográficos electrónicos en el ámbito italoespañol. <em>Language for International Communication: Linking Interdisciplinary Perspectives</em>, <em>3</em>, 329–338. <a href="https://doi.org/10.22364/lincs.2020.29">https://doi.org/10.22364/lincs.2020.29</a></div>
+    <div class="ref">Mavrou, I. (2017). Memoria operativa y expresión escrita: Un área de investigación pendiente en el campo de la Adquisición de Segundas Lenguas. <em>Porta Linguarum</em>, (27), 171–183. <a href="https://doi.org/10.30827/digibug.53968">https://doi.org/10.30827/digibug.53968</a></div>
+    <div class="ref">Munteanu Colán, D. (2007). El léxico latino patrimonial, criterio para la clasificación de las lenguas románicas. <em>Revue roumaine de linguistique</em>, <em>LII</em>(3), 245–253. <a href="https://www.diacronia.ro/indexing/details/A277">https://www.diacronia.ro/indexing/details/A277</a></div>
+    <div class="ref">Musto, S. (2018). A first recognition of the acquisition of articles in Spanish L3 by Italian students with English L2 [Una primera aproximación a la adquisición de los artículos en español como L3 por parte de estudiantes italianos principiantes con el inglés como L2]. <em>marcoELE. Revista de Didáctica Español Lengua Extranjera</em>, (26), 1–11. <a href="https://www.redalyc.org/articulo.oa?id=92155180005">https://www.redalyc.org/articulo.oa?id=92155180005</a></div>
+    <div class="ref">Silva, I. K. B. da, Erazo Muñoz, Á. M., y Silva, M. R. S. da. (2024). La intercomprensión entre lenguas románicas: Un camino al desarrollo sociocultural. <em>Revista Letras Raras</em>, <em>13</em>(3), Artículo e-3056. <a href="https://doi.org/10.5281/zenodo.12786194">https://doi.org/10.5281/zenodo.12786194</a></div>
+    <div class="ref">Sotolongo Oviedo, L., y Helguera Veiga, M. G. (2022). Interferencias léxicas del portugués en el español. <em>Revista Márgenes</em>, <em>10</em>(3), 113–132. <a href="https://revistas.uniss.edu.cu/index.php/margenes/article/view/1555">https://revistas.uniss.edu.cu/index.php/margenes/article/view/1555</a></div>
+    <p class="note" style="margin-top:1.4em">Nota: Rothman (2011) se cita como fuente secundaria a través de Musto (2018). Según APA 7, solo la fuente consultada (Musto, 2018) figura en la lista de referencias.</p>
+  </section>
+
+</main>
+</div>
+<script>document.getElementById("btn-theme").onclick=function(){var r=document.documentElement;var d=getComputedStyle(r).getPropertyValue("--bg").trim()==="#17171a";r.dataset.theme=d?"light":"dark";};</script>
+</body>
+</html>

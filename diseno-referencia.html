@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Diseño de referencia</title>
+<style>
+:root{--bg:#eceae4;--paper:#fff;--ink:#1d1d1f;--muted:#6b6b70;--accent:#7a1f2b;--line:#d9d6cd;--side:#f7f6f2;box-sizing:border-box}
+*,*:before,*:after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+.layout{display:flex;min-height:100vh}
+aside{width:270px;flex:none;background:var(--side);border-right:1px solid var(--line);padding:18px 14px;position:sticky;top:0;height:100vh;overflow:auto}
+aside h1{font:600 12px/1 system-ui;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:0 0 14px}
+#nav a{display:block;padding:4px 8px;color:var(--ink);text-decoration:none;border-radius:4px;font-size:13px}
+#nav a:hover{background:var(--line)}
+#nav a.l2{padding-left:22px;color:var(--muted)}
+.tools{margin-top:16px;display:flex;flex-direction:column;gap:6px}
+button{font:inherit;font-size:13px;padding:6px 10px;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:5px;cursor:pointer}
+button:hover{border-color:var(--accent)}
+main{flex:1;min-width:0;padding:24px 16px 60px}
+.page{max-width:820px;margin:0 auto 22px;background:var(--paper);padding:64px 72px;border:1px solid var(--line);box-shadow:0 2px 10px rgba(0,0,0,.07);font:12pt/1.6 Georgia,"Times New Roman",serif}
+.page h2,.page h3{font-family:Georgia,"Times New Roman",serif;margin:0 0 .8em}
+.page h2{font-size:1.5em;border-bottom:2px solid var(--accent);padding-bottom:.25em}
+.page h3{font-size:1.2em;margin-top:1.6em}
+.num{color:var(--accent);margin-right:.4em}
+.cover{text-align:center;min-height:900px;display:flex;flex-direction:column;justify-content:space-between}
+.cover .inst{font-weight:bold;text-transform:uppercase;letter-spacing:.05em}
+.cover .title{font-size:1.7em;font-weight:bold;margin:2.5em 0}
+.label{font:600 11px/1 system-ui;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:2px}
+.ref{padding-left:2em;text-indent:-2em;margin-bottom:.6em}
+@media(max-width:860px){.layout{display:block}aside{position:static;width:auto;height:auto;border-right:0;border-bottom:1px solid var(--line)}.page{padding:32px 22px}.cover{min-height:0;gap:2em}}
+@media print{aside{display:none!important}body,main{background:#fff;padding:0}.page{box-shadow:none;border:0;margin:0;page-break-after:always;max-width:none}}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17171a;--paper:#222226;--ink:#ececee;--muted:#9a9aa2;--accent:#d98a94;--line:#3a3a40;--side:#1c1c1f}}
+:root[data-theme="dark"]{--bg:#17171a;--paper:#222226;--ink:#ececee;--muted:#9a9aa2;--accent:#d98a94;--line:#3a3a40;--side:#1c1c1f}
+@media print{.page{background:#fff!important;color:#000!important}.page h2,.page h3{color:#000!important}}
+</style>
+</head>
+<body>
+<div class="layout">
+<aside>
+  <h1>Documento maestro</h1>
+  <nav id="nav">
+    <a href="#portada">Portada</a>
+    <a href="#cap1">Capítulo 1. Título de ejemplo</a>
+    <a class="l2" href="#cap1">1.1 Subcapítulo de ejemplo</a>
+    <a href="#refs">Referencias</a>
+  </nav>
+  <div class="tools"><button id="btn-theme">Cambiar tema</button>
+  <button onclick="window.print()">Imprimir / PDF</button></div>
+</aside>
+<main>
+  <section class="page cover" id="portada">
+    <div><div class="inst">Nombre de la institución</div><div>Programa académico</div></div>
+    <div class="title">Título de la monografía</div>
+    <div><span class="label">Autor</span>Nombre del autor<br><br><span class="label">Docente</span>Nombre del docente<br><br>Ciudad, fecha</div>
+  </section>
+  <section class="page" id="cap1">
+    <h2><span class="num">Capítulo 1.</span>Título de ejemplo</h2>
+    <h3><span class="num">1.1</span>Subcapítulo de ejemplo</h3>
+    <p>Texto de ejemplo para mostrar el diseño del párrafo.</p>
+  </section>
+  <section class="page" id="refs">
+    <h2>Referencias</h2>
+    <div class="ref">Apellido, A. (Año). Título de la obra de ejemplo. Editorial.</div>
+  </section>
+</main>
+</div>
+<script>document.getElementById("btn-theme").onclick=function(){var r=document.documentElement;var d=getComputedStyle(r).getPropertyValue("--bg").trim()==="#17171a";r.dataset.theme=d?"light":"dark";};</script>
+</body>
+</html>
