@@ -316,10 +316,20 @@ Todos los fragmentos de este documento se comprobaron con un script contra el te
 - **Nota:** el artículo indica que el estudio se hizo en escuelas cuya lengua de enseñanza es el turco y con permiso del Ministerio de Educación turco (pp. 4 y 12); de ahí «escolares de Turquía».
 - **Archivo y enlace:** `fuentes/dolas2022.pdf` · https://doi.org/10.5334/joc.201
 
-### C41 · Dolas et al. (2022), p. 9 · paráfrasis
-- **Frase en la monografía:** El alumnado multilingüe superó a sus compañeros bilingües y monolingües en las tres pruebas, una de ellas de memoria de trabajo; entre los estudiantes con altas capacidades, la memoria de trabajo no resultó un predictor significativo de la conciencia metalingüística.
+### C41 · Dolas et al. (2022), pp. 2, 4, 5, 6, 8, 9 y 11 · paráfrasis (actualizada el 21 de diciembre de 2026)
+- **Frase en la monografía:** Dos grupos, 81 de enseñanza ordinaria y 36 de un programa de altas capacidades (alumnado seleccionado por un cociente intelectual superior a 130). Lenguas del alumnado multilingüe en cada grupo. En ambos grupos, el alumnado multilingüe superó a sus compañeros en las tres pruebas, una de memoria de trabajo. Al predecir la conciencia metalingüística, la memoria de trabajo fue predictor en la enseñanza ordinaria (con el vocabulario y el número de lenguas), pero no en el grupo de altas capacidades (solo vocabulario y número de lenguas). Los dos resultados responden a preguntas distintas. El artículo da dos explicaciones posibles.
+- **Fragmento original (p. 4):** «The first group (n = 81) was from regular schooling programme and the second group was from a gifted programme (n = 36).»
+- **Fragmento original (p. 11):** «Gifted students are selected according to their IQ level higher than 130.»
+- **Fragmento original (p. 2):** «a child obtaining a total IQ higher than or equal to 130 is identified as gifted»
+- **Fragmento original (p. 4):** «The multilinguals of the 2.group were from private schools where the language of instruction is Turkish, additionally they had one year English immersion programme and learnt basic German as an optional third language.»
 - **Fragmento original (p. 9):** «multilingual participants in both groups could outperform their bi- and monolingual peers in all three tests»
+- **Fragmento original (p. 5):** «The independent variables were defined as WM, lexicon size and the number of languages learnt (mono-, bi- or multilingual) and the dependent variable was MeLA.»
+- **Fragmento original (p. 6):** «multilingualism, working memory and vocabulary were observed as significant contributing predictors»
+- **Fragmento original (p. 8):** «the variables of vocabulary size and multilingualism were observed as significant predictors»
 - **Fragmento original (p. 9):** «Unlike MeLA and lexicon size, WM was not observed as a significant predictor in the gifted group.»
+- **Fragmento original (p. 9):** «the constructs of working memory and general intelligence were not isomorphic»
+- **Fragmento original (p. 9):** «when analysis was conducted on MeLA and multilingualism on the observed level, WM may not explain more variance in the model»
+- **Nota:** la frase «Los dos resultados no se contradicen» es una aclaración de la monografía basada en el diseño descrito: la comparación de puntuaciones (p. 9) y la regresión que predice la conciencia metalingüística (pp. 5, 6 y 8) son análisis distintos.
 - **Archivo y enlace:** `fuentes/dolas2022.pdf` · https://doi.org/10.5334/joc.201
 
 ### C42 · Dolas et al. (2022), pp. 10 y 11 · paráfrasis
@@ -328,9 +338,13 @@ Todos los fragmentos de este documento se comprobaron con un script contra el te
 - **Fragmento original (p. 11):** «which caused a limited number of multilingual participants»
 - **Archivo y enlace:** `fuentes/dolas2022.pdf` · https://doi.org/10.5334/joc.201
 
-### C43 · Bouffier et al. (2020) y Dolas et al. (2022) · mención (alcance del apartado 7.3)
-- **Frase en la monografía:** Estas dos fuentes indican que la memoria de trabajo interviene cuando se aprenden varias lenguas a la vez, pero no estudian el aprendizaje simultáneo de varias lenguas romances.
-- **Respaldo:** no añade datos nuevos; resume C35 a C42. En Bouffier et al. las lenguas son luxemburgués y alemán (germánicas) y francés (romance); en Dolas et al., inglés y alemán (germánicas) con español, latín o francés como optativas. Ambos estudios son correlacionales (C39). La afirmación de que el vacío persiste es una valoración de la monografía sobre la literatura revisada.
+### C43 · Bouffier et al. (2020) y Dolas et al. (2022), pp. 287 y 4 · síntesis (alcance del apartado 7.3, actualizada el 21 de diciembre de 2026)
+- **Frase en la monografía:** Los dos estudios son correlacionales: muestran asociaciones, pero no prueban causa ni dirección. En Bouffier et al., dos lenguas germánicas (luxemburgués y alemán) y una romance (francés). En Dolas et al., los grupos multilingües estudiaban inglés y alemán; solo en un centro podían añadir como optativa español, latín o francés, y el artículo no indica cuántos lo hicieron ni analiza esas lenguas por separado.
+- **Fragmento original (p. 287):** «We should also acknowledge that the results of this correlational study do not directly inform us about the direction of the associations observed between WM and language proficiency»
+- **Archivo y enlace:** `fuentes/bouffier2020.pdf`
+- **Respaldo de Dolas et al.:** las lenguas de cada grupo están en C40 y C41 (p. 4). Dolas et al. no se describen a sí mismos como estudio correlacional, pero su análisis es de correlación y regresión sobre datos de un solo momento (pp. 5 y 9); que no pruebe causa es una valoración de la monografía.
+- **Nota:** la versión anterior decía que la memoria de trabajo «interviene» al aprender varias lenguas a la vez y que en ambos estudios «conviven lenguas germánicas con una o varias romances». Lo primero va más allá de lo que permiten dos estudios correlacionales; lo segundo no es exacto para Dolas et al., donde el texto solo menciona lenguas romances como optativas en uno de los dos grupos. Las figuras de Dolas et al. rotulan al grupo multilingüe como «TRENGGER+SPA» (pp. 7, 9 y 10), lo que sugiere que algunos cursaban español, pero el artículo no da cifras.
+
 
 ## 8. Marco conceptual
 
@@ -423,17 +437,17 @@ Resultado del script de comprobación del 21 de diciembre de 2026:
 
 - Referencias en la bibliografía: 15
 - Fuentes en fuentes.json: 15 (verificadas: 15), cada una con su PDF en `fuentes/`
-- Fragmentos de este documento hallados en su PDF: 114 de 114; en la página impresa indicada: 114 de 114
+- Fragmentos de este documento hallados en su PDF: 124 de 124; en la página impresa indicada: 124 de 124
 - Citas textuales en index.html: 5; con coincidencia exacta en la fuente: 5
 - Apariciones de cada referencia en el texto:
-  - Bouffier et al. (2020): 4
+  - Bouffier et al. (2020): 6
   - Briceño Nuñez (2024): 3
   - Calvo del Olmo et al. (2022): 1
   - Carullo y Torre (2009): 2
   - Creţu (2018): 4
   - Díaz Ferrero (2017): 7
   - Díaz Ferrero (2019): 2
-  - Dolas et al. (2022): 2
+  - Dolas et al. (2022): 4
   - Longobardi (2024): 4
   - Martín Gascueña y Sanmarco Bande (2020): 4
   - Mavrou (2017): 3
