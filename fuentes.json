@@ -2,11 +2,39 @@
   "proyecto": "El desafío del estudio de las lenguas romances en simultáneo",
   "norma": "APA 7.ª edición",
   "fecha_verificacion": "2026-12-21",
-  "nota_metodo": "El 21 de diciembre de 2026 se descargaron los 13 PDF a la carpeta fuentes/ (campo archivo_local) y su texto se extrajo con pdftotext. Cada cita de la monografía se contrastó con el PDF: texto, página impresa y cada dato. Los DOI se comprobaron en Crossref y en doi.org; los enlaces sin DOI, con una petición HTTP (respuesta 200). 'verificada' = true significa que el PDF se abrió y se leyó, y que cada pasaje citado está en la página indicada. Las fuentes sin paginación impresa se citan sin número de página y solo en paráfrasis.",
+  "nota_metodo": "El 21 de diciembre de 2026 se descargaron los 15 PDF (13 iniciales y 2 añadidos para el apartado 7.3) a la carpeta fuentes/ (campo archivo_local) y su texto se extrajo con pdftotext. Cada cita de la monografía se contrastó con el PDF: texto, página impresa y cada dato. Los DOI se comprobaron en Crossref y en doi.org; los enlaces sin DOI, con una petición HTTP (respuesta 200). 'verificada' = true significa que el PDF se abrió y se leyó, y que cada pasaje citado está en la página indicada. Las fuentes sin paginación impresa se citan sin número de página y solo en paráfrasis.",
   "fuentes": [
     {
+      "id": "bouffier2020",
+      "autores": [
+        "Bouffier, M.",
+        "Barbu, C.",
+        "Majerus, S."
+      ],
+      "anio": 2020,
+      "titulo": "Verbal working memory but not attention is related to language proficiency: Evidence from multilingual speakers",
+      "titulo_traducido": "La memoria de trabajo verbal, pero no la atención, se relaciona con el dominio de la lengua: Evidencia de hablantes multilingües",
+      "revista_editorial": "Psychologica Belgica",
+      "volumen": "60",
+      "numero": "1",
+      "paginas": "270-293",
+      "doi": "10.5334/pb.525",
+      "url": "https://doi.org/10.5334/pb.525",
+      "url_texto_leido": "https://psychologicabelgica.com/articles/525/files/submission/proof/525-1-4323-1-10-20200904.pdf",
+      "archivo_local": "fuentes/bouffier2020.pdf",
+      "idioma": "inglés",
+      "secciones_monografia": [
+        "Marco teórico 7.3"
+      ],
+      "paginacion_impresa": true,
+      "notas": "Leído completo el 2026-12-21. Acceso abierto (CC BY 4.0). Página impresa = página del PDF + 269. Estudio correlacional con 61 adultos trilingües de Luxemburgo (luxemburgués L1, alemán L2, francés L3, aprendidos en la escuela desde primer y segundo grado). Solo una de las tres lenguas es romance; no estudia el aprendizaje simultáneo de varias lenguas romances.",
+      "verificada": true
+    },
+    {
       "id": "briceno2024",
-      "autores": ["Briceño Nuñez, C. E."],
+      "autores": [
+        "Briceño Nuñez, C. E."
+      ],
       "anio": 2024,
       "titulo": "Interferencias lingüísticas en el aprendizaje de portugués como segunda lengua: Un estudio exploratorio con hablantes de español",
       "titulo_traducido": null,
@@ -19,14 +47,20 @@
       "url_texto_leido": "https://cienciaytecnologia.uteg.edu.ec/revista/index.php/cienciaytecnologia/article/download/687/820",
       "archivo_local": "fuentes/briceno2024.pdf",
       "idioma": "español",
-      "secciones_monografia": ["Estado del arte 6.2"],
+      "secciones_monografia": [
+        "Estado del arte 6.2"
+      ],
       "paginacion_impresa": false,
       "notas": "El PDF no tiene páginas numeradas: se cita solo en paráfrasis. El apellido figura sin tilde ('Nuñez') en el PDF y en Crossref; se respeta. Participantes: 50 aprendices de 18 a 38 años, de instituciones educativas y centros de idiomas; el estudio no precisa si son universitarios. Nombre completo: Chess Emmanuel; la fuente no indica género, por lo que el texto usa formas neutras.",
       "verificada": true
     },
     {
       "id": "calvo2022",
-      "autores": ["Calvo del Olmo, F. J.", "Fernandes Vailatti, T.", "De Fornel, T."],
+      "autores": [
+        "Calvo del Olmo, F. J.",
+        "Fernandes Vailatti, T.",
+        "De Fornel, T."
+      ],
       "anio": 2022,
       "titulo": "A intercompreensão como chave para a cooperação acadêmica do consórcio Unita: Uma experiência formativa",
       "titulo_traducido": "La intercomprensión como llave para la cooperación académica del consorcio Unita: Una experiencia formativa",
@@ -39,14 +73,19 @@
       "url_texto_leido": "https://revistas.ufpr.br/revistax/article/download/83763/46676",
       "archivo_local": "fuentes/calvo2022.pdf",
       "idioma": "portugués (con resumen y secciones en español y francés)",
-      "secciones_monografia": ["Estado del arte 6.3"],
+      "secciones_monografia": [
+        "Estado del arte 6.3"
+      ],
       "paginacion_impresa": true,
       "notas": "CORREGIDO el 2026-12-21: el artículo tiene TRES autores (falta Thomas De Fornel en la versión anterior), según la p. 453 y Crossref. La cita en el texto pasa a 'Calvo del Olmo et al. (2022)'. El título traducido es el que da el propio artículo (p. 453), con 'une' corregido a 'Una'. Se parafrasea a partir del resumen en español (p. 454). DOI hallado en Crossref.",
       "verificada": true
     },
     {
       "id": "carullo2009",
-      "autores": ["Carullo, A. M.", "Torre, M. L."],
+      "autores": [
+        "Carullo, A. M.",
+        "Torre, M. L."
+      ],
       "anio": 2009,
       "titulo": "InterRom: Un outil didactique pour l'apprentissage de l'intercompréhension en langues romanes",
       "titulo_traducido": "InterRom: Un dispositivo didáctico para la intercomprensión en lenguas romances",
@@ -58,14 +97,18 @@
       "url": "https://www.gerflint.fr/Base/Chili5/carullo.pdf",
       "archivo_local": "fuentes/carullo2009.pdf",
       "idioma": "francés, con versión en español en pp. 81-89",
-      "secciones_monografia": ["Estado del arte 6.3"],
+      "secciones_monografia": [
+        "Estado del arte 6.3"
+      ],
       "paginacion_impresa": true,
       "notas": "Fuente de más de 10 años mantenida por decisión del usuario. El título traducido es el de la versión en español del propio artículo (p. 81). Sin DOI en Crossref; la URL es la del editor (GERFLINT). Paráfrasis a partir de la versión en español (pp. 81-83).",
       "verificada": true
     },
     {
       "id": "cretu2018",
-      "autores": ["Creţu, R. M."],
+      "autores": [
+        "Creţu, R. M."
+      ],
       "anio": 2018,
       "titulo": "Entre la norma y el uso: Errores frecuentes en español en los alumnos rumanos",
       "titulo_traducido": null,
@@ -78,14 +121,19 @@
       "url_texto_leido": "https://www.diacronia.ro/indexing/details/A28967/pdf",
       "archivo_local": "fuentes/cretu2018.pdf",
       "idioma": "español",
-      "secciones_monografia": ["Estado del arte 6.1", "Marco conceptual 8.3 (interlengua)"],
+      "secciones_monografia": [
+        "Estado del arte 6.1",
+        "Marco conceptual 8.3 (interlengua)"
+      ],
       "paginacion_impresa": true,
       "notas": "El apellido figura con cedilla ('CREŢU') en el PDF; se respeta esa grafía. Sin DOI en Crossref; se usa la ficha estable de Diacronia. Coeditado por Jozsef Attila Tudomanyi Egyetem Kiado (Szeged) y Editura Universității de Vest din Timișoara, según el pie del PDF.",
       "verificada": true
     },
     {
       "id": "diaz2017",
-      "autores": ["Díaz Ferrero, A. M."],
+      "autores": [
+        "Díaz Ferrero, A. M."
+      ],
       "anio": 2017,
       "titulo": "Percepción de distancia lingüística en la adquisición de la lengua portuguesa por hispanohablantes",
       "titulo_traducido": null,
@@ -98,14 +146,20 @@
       "url_texto_leido": "https://periodicos.unb.br/index.php/horizontesla/article/download/1485/1309",
       "archivo_local": "fuentes/diaz2017.pdf",
       "idioma": "español",
-      "secciones_monografia": ["Estado del arte 6.2", "Marco teórico 7.2 (psicotipología)", "Marco conceptual 8.2 (transferencia negativa)"],
+      "secciones_monografia": [
+        "Estado del arte 6.2",
+        "Marco teórico 7.2 (psicotipología)",
+        "Marco conceptual 8.2 (transferencia negativa)"
+      ],
       "paginacion_impresa": true,
       "notas": "DOI hallado en Crossref el 2026-12-21 (no figura en el PDF).",
       "verificada": true
     },
     {
       "id": "diaz2019",
-      "autores": ["Díaz Ferrero, A. M."],
+      "autores": [
+        "Díaz Ferrero, A. M."
+      ],
       "anio": 2019,
       "titulo": "Un despiste en la traducción. Interferencias entre la lengua portuguesa y española en la prensa digital",
       "titulo_traducido": null,
@@ -118,14 +172,44 @@
       "url_texto_leido": "https://seer.ufu.br/index.php/dominiosdelinguagem/article/download/44305/26365/204483",
       "archivo_local": "fuentes/diaz2019.pdf",
       "idioma": "español",
-      "secciones_monografia": ["Estado del arte 6.1"],
+      "secciones_monografia": [
+        "Estado del arte 6.1"
+      ],
       "paginacion_impresa": true,
       "notas": "La autora figura como Doctora en Filología y Profesora titular (p. 485).",
       "verificada": true
     },
     {
+      "id": "dolas2022",
+      "autores": [
+        "Dolas, F.",
+        "Jessner, U.",
+        "Cedden, G."
+      ],
+      "anio": 2022,
+      "titulo": "Cognitive advantages of multilingual learning on metalinguistic awareness, working memory and L1 lexicon size: Reconceptualization of linguistic giftedness from a DMM perspective",
+      "titulo_traducido": "Ventajas cognitivas del aprendizaje multilingüe en la conciencia metalingüística, la memoria de trabajo y el tamaño del léxico en L1: Reconceptualización del talento lingüístico desde el Modelo Dinámico del Multilingüismo",
+      "revista_editorial": "Journal of Cognition",
+      "volumen": "5",
+      "numero": "1",
+      "paginas": "Artículo 10 (pp. 1-15)",
+      "doi": "10.5334/joc.201",
+      "url": "https://doi.org/10.5334/joc.201",
+      "url_texto_leido": "https://journalofcognition.org/articles/201/files/submission/proof/201-1-2045-2-10-20220614.pdf",
+      "archivo_local": "fuentes/dolas2022.pdf",
+      "idioma": "inglés",
+      "secciones_monografia": [
+        "Marco teórico 7.3"
+      ],
+      "paginacion_impresa": true,
+      "notas": "Leído completo el 2026-12-21. Acceso abierto (CC BY 4.0). Página impresa = página del PDF. Año 2022 según el propio PDF (publicado el 7 de enero de 2022, volumen 5); Crossref registra 2021 como fecha de emisión, pero se sigue el PDF. Versión corregida por la editorial (añade la referencia de Pinto et al., 1999). 117 escolares de 11 a 14 años en Turquía; el grupo multilingüe estudia inglés y alemán, con español, latín o francés como optativas. Estudio correlacional; no se centra en lenguas romances.",
+      "verificada": true
+    },
+    {
       "id": "longobardi2024",
-      "autores": ["Longobardi, S."],
+      "autores": [
+        "Longobardi, S."
+      ],
       "anio": 2024,
       "titulo": "El condicional en la interlengua de estudiantes italófonos de ELE",
       "titulo_traducido": null,
@@ -138,14 +222,19 @@
       "url_texto_leido": "https://revistas.uvigo.es/index.php/AFH/article/download/5846/3838/13071",
       "archivo_local": "fuentes/longobardi2024.pdf",
       "idioma": "español",
-      "secciones_monografia": ["Estado del arte 6.2"],
+      "secciones_monografia": [
+        "Estado del arte 6.2"
+      ],
       "paginacion_impresa": true,
       "notas": "El volumen aparece como 'Núm. XXVII-2'; se registra como volumen XXVII, número 2. DOI hallado en Crossref el 2026-12-21. Corpus (p. 140): '184 ejercicios de gramática contrastiva [...] Se trata de traducciones didácticas del italiano al español'.",
       "verificada": true
     },
     {
       "id": "martin2020",
-      "autores": ["Martín Gascueña, R.", "Sanmarco Bande, M. T."],
+      "autores": [
+        "Martín Gascueña, R.",
+        "Sanmarco Bande, M. T."
+      ],
       "anio": 2020,
       "titulo": "Falsos amigos léxicos y recursos lexicográficos electrónicos en el ámbito italoespañol",
       "titulo_traducido": null,
@@ -158,14 +247,19 @@
       "url_texto_leido": "https://www.apgads.lu.lv/fileadmin/user_upload/lu_portal/apgads/PDF/LINCS-2020/lincs.2020.29.pdf",
       "archivo_local": "fuentes/martin2020.pdf",
       "idioma": "español",
-      "secciones_monografia": ["Estado del arte 6.1", "Marco conceptual 8.4 (falsos cognados)"],
+      "secciones_monografia": [
+        "Estado del arte 6.1",
+        "Marco conceptual 8.4 (falsos cognados)"
+      ],
       "paginacion_impresa": true,
       "notas": "Ambas autoras figuran como 'Dra., Prof.ª' (p. 338).",
       "verificada": true
     },
     {
       "id": "mavrou2017",
-      "autores": ["Mavrou, I."],
+      "autores": [
+        "Mavrou, I."
+      ],
       "anio": 2017,
       "titulo": "Memoria operativa y expresión escrita: Un área de investigación pendiente en el campo de la Adquisición de Segundas Lenguas",
       "titulo_traducido": null,
@@ -178,14 +272,18 @@
       "url_texto_leido": "https://discovery.ucl.ac.uk/10123195/1/Mavrou_2017.pdf",
       "archivo_local": "fuentes/mavrou2017.pdf",
       "idioma": "español",
-      "secciones_monografia": ["Marco teórico 7.3"],
+      "secciones_monografia": [
+        "Marco teórico 7.3"
+      ],
       "paginacion_impresa": true,
       "notas": "DOI hallado en Crossref el 2026-12-21 (resuelve al repositorio Digibug de la Universidad de Granada). Trata la memoria operativa y la escritura en L2/LE en general, no el aprendizaje simultáneo de lenguas romances.",
       "verificada": true
     },
     {
       "id": "munteanu2007",
-      "autores": ["Munteanu Colán, D."],
+      "autores": [
+        "Munteanu Colán, D."
+      ],
       "anio": 2007,
       "titulo": "El léxico latino patrimonial, criterio para la clasificación de las lenguas románicas",
       "titulo_traducido": null,
@@ -198,14 +296,18 @@
       "url_texto_leido": "https://www.diacronia.ro/indexing/details/A277/pdf",
       "archivo_local": "fuentes/munteanu2007.pdf",
       "idioma": "español",
-      "secciones_monografia": ["Marco teórico 7.1"],
+      "secciones_monografia": [
+        "Marco teórico 7.1"
+      ],
       "paginacion_impresa": true,
       "notas": "Obra de base clásica (más de 10 años) mantenida por decisión del usuario. El PDF abrevia la revista como 'RRL' (Editura Academiei, București). Sin DOI en Crossref; se usa la ficha estable de Diacronia. La fuente no indica el género de la persona autora; el texto usa formas neutras.",
       "verificada": true
     },
     {
       "id": "musto2018",
-      "autores": ["Musto, S."],
+      "autores": [
+        "Musto, S."
+      ],
       "anio": 2018,
       "titulo": "A first recognition of the acquisition of articles in Spanish L3 by Italian students with English L2",
       "titulo_traducido": "Una primera aproximación a la adquisición de los artículos en español como L3 por parte de estudiantes italianos principiantes con el inglés como L2",
@@ -218,14 +320,20 @@
       "url_texto_leido": "https://www.redalyc.org/journal/921/92155180005/92155180005.pdf",
       "archivo_local": "fuentes/musto2018.pdf",
       "idioma": "inglés (resumen también en español)",
-      "secciones_monografia": ["Marco teórico 7.2"],
+      "secciones_monografia": [
+        "Marco teórico 7.2"
+      ],
       "paginacion_impresa": true,
       "notas": "El título traducido es el del resumen en español del propio artículo (p. 1). En el PDF de Redalyc, la página impresa 1 es la página 2 del archivo. Estudia solo la adquisición de los artículos del español como L3 por universitarios italianos principiantes con inglés como L2. La biografía usa 'He' para el autor. El Modelo de Preponderancia Tipológica se cita como Rothman (2011, como se citó en Musto, 2018); Rothman (2011) no se leyó y no figura en la bibliografía. Sin DOI en Crossref.",
       "verificada": true
     },
     {
       "id": "silva2024",
-      "autores": ["Silva, I. K. B. da", "Erazo Muñoz, Á. M.", "Silva, M. R. S. da"],
+      "autores": [
+        "Silva, I. K. B. da",
+        "Erazo Muñoz, Á. M.",
+        "Silva, M. R. S. da"
+      ],
       "anio": 2024,
       "titulo": "La intercomprensión entre lenguas románicas: Un camino al desarrollo sociocultural",
       "titulo_traducido": null,
@@ -238,14 +346,20 @@
       "url_texto_leido": "https://revistas.editora.ufcg.edu.br/index.php/RLR/article/download/3056/2781/7048",
       "archivo_local": "fuentes/silva2024.pdf",
       "idioma": "español",
-      "secciones_monografia": ["Estado del arte 6.3", "Marco conceptual 8.5 (intercomprensión)"],
+      "secciones_monografia": [
+        "Estado del arte 6.3",
+        "Marco conceptual 8.5 (intercomprensión)"
+      ],
       "paginacion_impresa": false,
       "notas": "CORREGIDO el 2026-12-21: la segunda autora figura como 'Ángela Maria Erazo Muñoz', por lo que su inicial lleva tilde (Á.). Artículo con número electrónico (e-3056) y sin páginas numeradas: se cita solo en paráfrasis. Los participantes de Romanofonia e Cinema 6 eran franceses, españoles, italianos y brasileños (nacionalidades, no lenguas).",
       "verificada": true
     },
     {
       "id": "sotolongo2022",
-      "autores": ["Sotolongo Oviedo, L.", "Helguera Veiga, M. G."],
+      "autores": [
+        "Sotolongo Oviedo, L.",
+        "Helguera Veiga, M. G."
+      ],
       "anio": 2022,
       "titulo": "Interferencias léxicas del portugués en el español",
       "titulo_traducido": null,
@@ -258,25 +372,68 @@
       "url_texto_leido": "https://dspace.uclv.edu.cu/server/api/core/bitstreams/619ad5c8-cb4d-4e93-accf-bf0e3f862b93/content",
       "archivo_local": "fuentes/sotolongo2022.pdf",
       "idioma": "español",
-      "secciones_monografia": ["Estado del arte 6.1", "Marco conceptual 8.1 (interferencia)", "Marco conceptual 8.4 (falsos cognados)"],
+      "secciones_monografia": [
+        "Estado del arte 6.1",
+        "Marco conceptual 8.1 (interferencia)",
+        "Marco conceptual 8.4 (falsos cognados)"
+      ],
       "paginacion_impresa": true,
       "notas": "Orden de autoras según el apartado '¿Cómo citar este artículo?' del propio artículo, que también da la URL de la revista usada como enlace estable. Sin DOI en Crossref. Distinción terminológica (pp. 116-117): falsos amigos = cognados con mismo origen etimológico; falsos cognados = palabras parecidas sin raíz común.",
       "verificada": true
     }
   ],
   "no_verificadas_o_descartadas": [
-    {"fuente": "Diccionario de términos clave de ELE (Centro Virtual Cervantes)", "motivo": "Sitio en mantenimiento (redirección)."},
-    {"fuente": "Artículo sobre falsos amigos en Sendebar (Universidad de Granada)", "motivo": "Acceso bloqueado por el servidor."},
-    {"fuente": "Chenoll (Ministerio de Educación, 2008)", "motivo": "Conexión cortada en dos intentos."},
-    {"fuente": "Artículo sobre intercomprensión en Italianistica (USP)", "motivo": "Error de redirecciones."},
-    {"fuente": "Errores léxicos en la interlengua de aprendientes L2, Cuadernos de Filología Italiana (UCM)", "motivo": "Error de redirecciones."},
-    {"fuente": "Artículo sobre errores verbales en RILE (raco.cat)", "motivo": "HTTP 403."},
-    {"fuente": "Medina Granda (digitum.um.es)", "motivo": "HTTP 403."},
-    {"fuente": "Linck et al. (2014), Psychonomic Bulletin & Review", "motivo": "Muro de pago."},
-    {"fuente": "Puig-Mayenco, González Alonso y Rothman (2020), Second Language Research", "motivo": "HTTP 403 en SAGE."},
-    {"fuente": "Ceberio (UNRC)", "motivo": "El PDF no indica revista, año ni páginas."},
-    {"fuente": "Rothman (2011)", "motivo": "No leída; solo se menciona a través de Musto (2018) como fuente secundaria."},
-    {"fuente": "Kellerman (1983)", "motivo": "No leída; Díaz Ferrero (2017) le atribuye el concepto de psicotipología, pero la monografía no lo cita."},
-    {"fuente": "Sadouki (2025), Giovannoli et al. (2020), Karadzhunkova (2019), Goes de Andrade (2014), Alonso Rey (2013), Meissner (2010)", "motivo": "Leídas pero excluidas por decisión del usuario o sustituidas por fuentes más recientes."}
+    {
+      "fuente": "Diccionario de términos clave de ELE (Centro Virtual Cervantes)",
+      "motivo": "Sitio en mantenimiento (redirección)."
+    },
+    {
+      "fuente": "Artículo sobre falsos amigos en Sendebar (Universidad de Granada)",
+      "motivo": "Acceso bloqueado por el servidor."
+    },
+    {
+      "fuente": "Chenoll (Ministerio de Educación, 2008)",
+      "motivo": "Conexión cortada en dos intentos."
+    },
+    {
+      "fuente": "Artículo sobre intercomprensión en Italianistica (USP)",
+      "motivo": "Error de redirecciones."
+    },
+    {
+      "fuente": "Errores léxicos en la interlengua de aprendientes L2, Cuadernos de Filología Italiana (UCM)",
+      "motivo": "Error de redirecciones."
+    },
+    {
+      "fuente": "Artículo sobre errores verbales en RILE (raco.cat)",
+      "motivo": "HTTP 403."
+    },
+    {
+      "fuente": "Medina Granda (digitum.um.es)",
+      "motivo": "HTTP 403."
+    },
+    {
+      "fuente": "Linck et al. (2014), Psychonomic Bulletin & Review",
+      "motivo": "Muro de pago."
+    },
+    {
+      "fuente": "Puig-Mayenco, González Alonso y Rothman (2020), Second Language Research",
+      "motivo": "HTTP 403 en SAGE."
+    },
+    {
+      "fuente": "Ceberio (UNRC)",
+      "motivo": "El PDF no indica revista, año ni páginas."
+    },
+    {
+      "fuente": "Rothman (2011)",
+      "motivo": "No leída; solo se menciona a través de Musto (2018) como fuente secundaria."
+    },
+    {
+      "fuente": "Kellerman (1983)",
+      "motivo": "No leída; Díaz Ferrero (2017) le atribuye el concepto de psicotipología, pero la monografía no lo cita."
+    },
+    {
+      "fuente": "Sadouki (2025), Giovannoli et al. (2020), Karadzhunkova (2019), Goes de Andrade (2014), Alonso Rey (2013), Meissner (2010)",
+      "motivo": "Leídas pero excluidas por decisión del usuario o sustituidas por fuentes más recientes."
+    }
   ]
 }

@@ -21,6 +21,8 @@ En las citas textuales, la primera letra puede pasar de mayúscula a minúscula 
 
 Las fuentes sin paginación impresa (Briceño Nuñez, 2024; Silva et al., 2024) se usan **solo en paráfrasis**.
 
+Las dos fuentes del apartado 7.3 añadidas el 21 de diciembre de 2026 (Bouffier et al., 2020; Dolas et al., 2022) están en inglés: sus fragmentos se copian en el idioma original y la monografía los resume en español con palabras propias.
+
 Todos los fragmentos de este documento se comprobaron con un script contra el texto extraído de los PDF de `fuentes/`, incluida la página impresa en la que aparece cada uno (ver «Comprobación automática» al final).
 
 ---
@@ -262,61 +264,114 @@ Todos los fragmentos de este documento se comprobaron con un script contra el te
 - **Fragmento original (p. 178):** «El campo de la ASL necesita estudios específicos sobre la MO y los procesos de producción textual, así como modelos teóricos explicativos de dicha relación.»
 - **Archivo y enlace:** `fuentes/mavrou2017.pdf`
 
+### C35 · Bouffier et al. (2020), pp. 273 y 275 · paráfrasis
+- **Frase en la monografía:** Estudiaron a 61 adultos jóvenes de Luxemburgo con el luxemburgués como lengua materna, que en la escuela empezaron el alemán en primer grado y el francés en segundo.
+- **Fragmento original (p. 273):** «All Luxembourgish citizens start learning German as L2 at first grade and French as L3 at second grade.»
+- **Fragmento original (p. 275):** «The final sample was composed of 61 participants»
+- **Archivo y enlace:** `fuentes/bouffier2020.pdf` · https://doi.org/10.5334/pb.525
+
+### C36 · Bouffier et al. (2020), p. 270 · paráfrasis
+- **Frase en la monografía:** Relación sólida entre la memoria de trabajo verbal y el dominio de las lenguas no maternas; las pruebas de atención no mostraron un vínculo fiable con ese dominio.
+- **Fragmento original (p. 270):** «we observed robust evidence for an association between auditory-verbal WM abilities and non-native language proficiency»
+- **Fragmento original (p. 270):** «we observed no reliable evidence in favor of an association between language proficiency and auditory-verbal/visuo-spatial attentional measures»
+- **Archivo y enlace:** `fuentes/bouffier2020.pdf` · https://doi.org/10.5334/pb.525
+
+### C37 · Bouffier et al. (2020), p. 284 · paráfrasis
+- **Frase en la monografía:** El vínculo más sólido apareció con el francés, la última lengua aprendida y la que estos hablantes aún no dominan del todo.
+- **Fragmento original (p. 284):** «This indicates that the most reliable link between language ability and WM abilities is observed for L3, the latest learned and not yet fully mastered language.»
+- **Archivo y enlace:** `fuentes/bouffier2020.pdf` · https://doi.org/10.5334/pb.525
+
+### C38 · Bouffier et al. (2020), p. 285 · paráfrasis
+- **Frase en la monografía:** El francés, al ser romance, está más lejos del luxemburgués que el alemán en sonidos y gramática, de modo que aprenderlo podría exigir más a la memoria de trabajo verbal. Como línea futura, propone estudiar poblaciones multilingües con lenguas de distintas familias, por ejemplo el español frente al italiano o al árabe.
+- **Fragmento original (p. 285):** «On the other hand, French (L3) is a Romance language more distant from Luxembourgish at phonological and grammatical levels, and hence may be more difficult to acquire for a native speaker of Luxembourgish.»
+- **Fragmento original (p. 285):** «language proficiency in that case may also be linked more strongly with verbal WM abilities as these will be solicited more extensively during the language learning process»
+- **Fragmento original (p. 285):** «Future studies might further explore this question by assessing multilingual populations involving languages from different families (e.g., Spanish versus Italian or versus Arabic).»
+- **Archivo y enlace:** `fuentes/bouffier2020.pdf` · https://doi.org/10.5334/pb.525
+
+### C39 · Bouffier et al. (2020), p. 287 · paráfrasis
+- **Frase en la monografía:** Por ser un estudio correlacional, no permite saber si la memoria favorece el dominio de las lenguas o al revés.
+- **Fragmento original (p. 287):** «We should also acknowledge that the results of this correlational study do not directly inform us about the direction of the associations observed between WM and language proficiency»
+- **Archivo y enlace:** `fuentes/bouffier2020.pdf` · https://doi.org/10.5334/pb.525
+
+### C40 · Dolas et al. (2022), p. 4 · paráfrasis
+- **Frase en la monografía:** 117 escolares de Turquía, de entre 11 y 14 años, que estudiaban una, dos o más lenguas; en uno de los centros, el grupo multilingüe recibía parte de las clases en inglés, cursaba alemán como tercera lengua obligatoria y podía elegir además español, latín o francés.
+- **Fragmento original (p. 4):** «The study was conducted with 117 participants of two groups aged between 11 and 14.»
+- **Fragmento original (p. 4):** «In both groups the participants were grouped as monolinguals (n = 25, n = 9), bilinguals (n = 36, n = 14) and multilingual learners (n = 20, n = 13).»
+- **Fragmento original (p. 4):** «The multilingual learners in the first group were from a multilingual (IB-International Baccalaureate) school where English is the language of bilingual education and German is a compulsory third language. Spanish, Latin and French are optional.»
+- **Nota:** el artículo indica que el estudio se hizo en escuelas cuya lengua de enseñanza es el turco y con permiso del Ministerio de Educación turco (pp. 4 y 12); de ahí «escolares de Turquía».
+- **Archivo y enlace:** `fuentes/dolas2022.pdf` · https://doi.org/10.5334/joc.201
+
+### C41 · Dolas et al. (2022), p. 9 · paráfrasis
+- **Frase en la monografía:** El alumnado multilingüe superó a sus compañeros bilingües y monolingües en las tres pruebas, una de ellas de memoria de trabajo; entre los estudiantes con altas capacidades, la memoria de trabajo no resultó un predictor significativo de la conciencia metalingüística.
+- **Fragmento original (p. 9):** «multilingual participants in both groups could outperform their bi- and monolingual peers in all three tests»
+- **Fragmento original (p. 9):** «Unlike MeLA and lexicon size, WM was not observed as a significant predictor in the gifted group.»
+- **Archivo y enlace:** `fuentes/dolas2022.pdf` · https://doi.org/10.5334/joc.201
+
+### C42 · Dolas et al. (2022), pp. 10 y 11 · paráfrasis
+- **Frase en la monografía:** Manejar dos o más sistemas lingüísticos podría acelerar el desarrollo de esa memoria, aunque el grupo multilingüe fue reducido.
+- **Fragmento original (p. 10):** «two or more systems in one mind can accelerate the development of MeLA and WM»
+- **Fragmento original (p. 11):** «which caused a limited number of multilingual participants»
+- **Archivo y enlace:** `fuentes/dolas2022.pdf` · https://doi.org/10.5334/joc.201
+
+### C43 · Bouffier et al. (2020) y Dolas et al. (2022) · mención (alcance del apartado 7.3)
+- **Frase en la monografía:** Estas dos fuentes indican que la memoria de trabajo interviene cuando se aprenden varias lenguas a la vez, pero no estudian el aprendizaje simultáneo de varias lenguas romances.
+- **Respaldo:** no añade datos nuevos; resume C35 a C42. En Bouffier et al. las lenguas son luxemburgués y alemán (germánicas) y francés (romance); en Dolas et al., inglés y alemán (germánicas) con español, latín o francés como optativas. Ambos estudios son correlacionales (C39). La afirmación de que el vacío persiste es una valoración de la monografía sobre la literatura revisada.
+
 ## 8. Marco conceptual
 
-### C35 · Sotolongo Oviedo y Helguera Veiga (2022), p. 117 · paráfrasis (interferencia)
+### C44 · Sotolongo Oviedo y Helguera Veiga (2022), p. 117 · paráfrasis (interferencia)
 - **Frase en la monografía:** Entre lenguas próximas, *transferencia* e *interferencia* se usan a veces como sinónimos. No hay una definición común, porque cada investigador parte de criterios propios. Lo habitual es ordenarlas por plano: fónico, morfológico, léxico o sintáctico.
 - **Fragmento original (p. 117):** «En dos lenguas cercanas, aparece la transferencia lingüística, término en ocasiones empleado como sinónimo de interferencia.»
 - **Fragmento original (p. 117):** «Resulta complejo establecer una definición completa del término interferencia, pues la mayor parte de los investigadores se rigen por distintos criterios y enfoques.»
 - **Fragmento original (p. 117):** «eligen separar las interferencias de acuerdo con los distintos niveles de la lengua: fónico, morfológico, lexical y sintáctico»
 - **Archivo y enlace:** `fuentes/sotolongo2022.pdf`
 
-### C36 · Díaz Ferrero (2017), p. 18 · **TEXTUAL** (transferencia negativa)
+### C45 · Díaz Ferrero (2017), p. 18 · **TEXTUAL** (transferencia negativa)
 - **Frase en la monografía:** “cuando los elementos transferidos dan lugar a errores se denomina transferencia negativa o interferencia” (p. 18).
 - **Fragmento original (p. 18):** «cuando se trasladan con éxito elementos de una lengua a otra el proceso se denomina transferencia positiva, y, por el contrario, cuando los elementos transferidos dan lugar a errores se denomina transferencia negativa o interferencia»
 - **Archivo y enlace:** `fuentes/diaz2017.pdf`
 
-### C37 · Díaz Ferrero (2017), p. 18 · paráfrasis (transferencia negativa)
+### C46 · Díaz Ferrero (2017), p. 18 · paráfrasis (transferencia negativa)
 - **Frase en la monografía:** La transferencia puede darse en cualquier plano de la lengua, del fonético al pragmático, y en ella influyen tanto las propias lenguas como la psicología del estudiante.
 - **Fragmento original (p. 18):** «Este proceso de transferencia se puede producir en todos los niveles de la lengua: semántico, léxico, morfosintáctico, fonético o pragmático, e intervienen no solo factores lingüísticos sino también psicológicos.»
 - **Archivo y enlace:** `fuentes/diaz2017.pdf`
 
-### C38 · Creţu (2018), p. 432 · **TEXTUAL** (interlengua)
+### C47 · Creţu (2018), p. 432 · **TEXTUAL** (interlengua)
 - **Frase en la monografía:** “la interlengua es un sistema lingüístico cognitivo, específico, de una lengua no materna, es decir el que posee un hablante no nativo” (p. 432).
 - **Fragmento original (p. 432):** «La interlengua es un sistema lingüístico cognitivo, específico, de una lengua no materna, es decir el que posee un hablante no nativo.»
 - **Archivo y enlace:** `fuentes/cretu2018.pdf`
 
-### C39 · Creţu (2018), p. 432 · paráfrasis (interlengua)
+### C48 · Creţu (2018), p. 432 · paráfrasis (interlengua)
 - **Frase en la monografía:** Su estudio permite conocer qué procesos mentales pone en marcha quien aprende un idioma nuevo.
 - **Fragmento original (p. 432):** «Los estudios sobre la interlengua intentan descubrir qué ocurre en la mente del aprendiz a la hora de aprender un nuevo idioma.»
 - **Archivo y enlace:** `fuentes/cretu2018.pdf`
 
-### C40 · Martín Gascueña y Sanmarco Bande (2020), p. 331 · **TEXTUAL** (falsos cognados)
+### C49 · Martín Gascueña y Sanmarco Bande (2020), p. 331 · **TEXTUAL** (falsos cognados)
 - **Frase en la monografía:** “la interferencia lingüística entre dos lenguas, generada por una semejanza formal de términos o expresiones cuyo significado es total o parcialmente diferente” (p. 331).
 - **Fragmento original (p. 331):** «Podemos definir el falso amigo como la interferencia lingüística entre dos lenguas, generada por una semejanza formal de términos o expresiones cuyo significado es total o parcialmente diferente.»
 - **Archivo y enlace:** `fuentes/martin2020.pdf`
 
-### C41 · Sotolongo Oviedo y Helguera Veiga (2022), pp. 116–117 · paráfrasis (falsos cognados)
+### C50 · Sotolongo Oviedo y Helguera Veiga (2022), pp. 116–117 · paráfrasis (falsos cognados)
 - **Frase en la monografía:** Los falsos amigos se presentan como voces cognadas: comparten el mismo origen, pero su forma o su significado cambiaron de una lengua a otra.
 - **Fragmento original (p. 116):** «beneficia la formación de vocablos cognados o «falsos amigos», que, a pesar de compartir un mismo origen etimológico, pueden presentar variaciones leves o cambios abruptos en su evolución fonética o en su significado»
 - **Fragmento original (p. 117):** «Se relacionan con el término cognado, que abarca a aquellos vocablos que han tenido un mismo origen etimológico, pero varían en cuanto a la evolución fonética.»
 - **Archivo y enlace:** `fuentes/sotolongo2022.pdf`
 
-### C42 · Sotolongo Oviedo y Helguera Veiga (2022), p. 117 · paráfrasis (falsos cognados)
+### C51 · Sotolongo Oviedo y Helguera Veiga (2022), p. 117 · paráfrasis (falsos cognados)
 - **Frase en la monografía:** Los falsos cognados son palabras de dos idiomas que se parecen en la forma o en el significado aunque no procedan de la misma raíz.
 - **Fragmento original (p. 117):** ««falsos cognados», que son palabras que pertenecen a idiomas diferentes pero que se asemejan en cuanto a forma o significado, a pesar de que no provienen de una misma raíz lingüística»
 - **Archivo y enlace:** `fuentes/sotolongo2022.pdf`
 
-### C43 · Sotolongo Oviedo y Helguera Veiga (2022), p. 114 · **TEXTUAL** breve (falsos cognados)
+### C52 · Sotolongo Oviedo y Helguera Veiga (2022), p. 114 · **TEXTUAL** breve (falsos cognados)
 - **Frase en la monografía:** el mismo artículo habla de interferencias relacionadas con los “falsos amigos o cognados” (p. 114).
 - **Fragmento original (p. 114):** «diferentes interferencias relacionadas con los falsos amigos o cognados»
 - **Archivo y enlace:** `fuentes/sotolongo2022.pdf`
 
-### C44 · Sotolongo Oviedo y Helguera Veiga (2022) y Martín Gascueña y Sanmarco Bande (2020) · mención (falsos cognados)
+### C53 · Sotolongo Oviedo y Helguera Veiga (2022) y Martín Gascueña y Sanmarco Bande (2020) · mención (falsos cognados)
 - **Frase en la monografía:** En esta monografía, *falso cognado* se usa en el sentido estricto que recogen Sotolongo Oviedo y Helguera Veiga (2022) y *falso amigo* para cualquier semejanza formal engañosa, como en la definición de Martín Gascueña y Sanmarco Bande (2020).
-- **Respaldo:** no añade datos nuevos; remite a las definiciones de C40 y C42. La decisión terminológica es de la monografía, no de las fuentes.
+- **Respaldo:** no añade datos nuevos; remite a las definiciones de C49 y C51. La decisión terminológica es de la monografía, no de las fuentes.
 
-### C45 · Silva et al. (2024), sin paginación (sección 1, Introducción) · paráfrasis (intercomprensión)
+### C54 · Silva et al. (2024), sin paginación (sección 1, Introducción) · paráfrasis (intercomprensión)
 - **Frase en la monografía:** La intercomprensión es un enfoque plural de enseñanza y aprendizaje que favorece la competencia plurilingüe; con él, el estudiante descubre que su lengua materna y lo vivido a través de ella le facilitan el acceso a otras lenguas emparentadas, como en la familia romance.
 - **Fragmento original (Introducción):** «el enfoque de intercomprensión (en adelante CI), que, entre sus muchas aportaciones, corrobora el desarrollo de la competencia plurilingüe»
 - **Fragmento original (Introducción):** «A través de este enfoque plural, el sujeto comprende que su lengua materna y las experiencias socioculturales vividas a través de ella pueden servir de puente para el aprendizaje de otras lenguas pertenecientes a la misma familia o tronco lingüístico, como es el caso de la familia romance»
@@ -329,37 +384,41 @@ Todos los fragmentos de este documento se comprobaron con un script contra el te
 
 | Fuente | Citas | Textuales |
 |---|---|---|
+| Bouffier et al. (2020) | C35, C36, C37, C38, C39, C43 | 0 |
 | Briceño Nuñez (2024) | C16 | 0 |
 | Calvo del Olmo et al. (2022) | C21 | 0 |
 | Carullo y Torre (2009) | C17, C18, C19 | 0 |
-| Creţu (2018) | C9, C10, C38, C39 | 1 |
-| Díaz Ferrero (2017) | C11, C12, C28, C36, C37 | 2 |
+| Creţu (2018) | C9, C10, C47, C48 | 1 |
+| Díaz Ferrero (2017) | C11, C12, C28, C45, C46 | 2 |
 | Díaz Ferrero (2019) | C3, C4, C5 | 0 |
+| Dolas et al. (2022) | C40, C41, C42, C43 | 0 |
 | Longobardi (2024) | C13, C14, C15 | 0 |
-| Martín Gascueña y Sanmarco Bande (2020) | C1, C2, C40, C44 | 1 |
+| Martín Gascueña y Sanmarco Bande (2020) | C1, C2, C49, C53 | 1 |
 | Mavrou (2017) | C32, C33, C34 | 0 |
 | Munteanu Colán (2007) | C22, C23, C24, C25 | 0 |
 | Musto (2018) | C26, C27, C29 (secundaria), C30, C31 | 0 |
-| Silva et al. (2024) | C20, C45 | 0 |
-| Sotolongo Oviedo y Helguera Veiga (2022) | C6, C7, C8, C35, C41, C42, C43, C44 | 1 |
+| Silva et al. (2024) | C20, C54 | 0 |
+| Sotolongo Oviedo y Helguera Veiga (2022) | C6, C7, C8, C44, C50, C51, C52, C53 | 1 |
 
-Total: 45 entradas de cita, 13 referencias y 5 citas textuales. Rothman (2011) aparece solo como fuente secundaria (C29).
+Total: 54 entradas de cita, 15 referencias y 5 citas textuales. Rothman (2011) aparece solo como fuente secundaria (C29).
 
 ## Comprobación automática
 
 Resultado del script de comprobación del 21 de diciembre de 2026:
 
-- Referencias en la bibliografía: 13
-- Fuentes en fuentes.json: 13 (verificadas: 13), cada una con su PDF en `fuentes/`
-- Fragmentos de este documento hallados en su PDF: 93 de 93; en la página impresa indicada: 93 de 93
+- Referencias en la bibliografía: 15
+- Fuentes en fuentes.json: 15 (verificadas: 15), cada una con su PDF en `fuentes/`
+- Fragmentos de este documento hallados en su PDF: 109 de 109; en la página impresa indicada: 109 de 109
 - Citas textuales en index.html: 5; con coincidencia exacta en la fuente: 5
 - Apariciones de cada referencia en el texto:
+  - Bouffier et al. (2020): 4
   - Briceño Nuñez (2024): 2
   - Calvo del Olmo et al. (2022): 1
   - Carullo y Torre (2009): 2
   - Creţu (2018): 4
   - Díaz Ferrero (2017): 6
   - Díaz Ferrero (2019): 2
+  - Dolas et al. (2022): 2
   - Longobardi (2024): 3
   - Martín Gascueña y Sanmarco Bande (2020): 4
   - Mavrou (2017): 3
@@ -372,4 +431,4 @@ Resultado del script de comprobación del 21 de diciembre de 2026:
 - Referencias sin cita en el texto: 0
 - Errores: 0 · Avisos: 0
 
-Control del propio script: en una copia de prueba con cuatro errores introducidos a propósito (una cita inventada, una cita textual alterada, un fragmento alterado y una página equivocada), el script detectó los cuatro.
+Control del propio script: en una copia de prueba con cuatro errores introducidos a propósito (una cita inventada, una cita textual alterada, un fragmento alterado y una página equivocada), el script detectó los cuatro. Tras añadir Bouffier et al. (2020) y Dolas et al. (2022) se repitió el control con tres errores en esas fuentes (una página equivocada, un fragmento alterado y un año cambiado en una cita) y el script detectó los tres.
