@@ -94,11 +94,15 @@ Todos los fragmentos de este documento se comprobaron con un script contra el te
 
 ## 6.2 Transferencia negativa e interlengua
 
-### C11 · Díaz Ferrero (2017), p. 15 · paráfrasis
-- **Frase en la monografía:** Entrevistó a los 43 estudiantes de portugués del Grado de Traducción e Interpretación de la Universidad de Granada, en tres niveles. Calculaban mal la separación entre las lenguas: al principio apenas notaban diferencias y las percibían a medida que dominaban la lengua, lo que puede propiciar transferencias negativas al traducir.
+### C11 · Díaz Ferrero (2017), pp. 15, 21–22 y 28 · paráfrasis
+- **Frase en la monografía:** Recogió, mediante un cuestionario, las respuestas de los 43 estudiantes hispanohablantes de portugués del Grado de Traducción e Interpretación de la Universidad de Granada, repartidos en tres niveles (pp. 21–22). Aunque el artículo habla de entrevistas, los resultados proceden de esos cuestionarios (p. 28). Calculaban mal la separación entre las lenguas: al principio apenas notaban diferencias y las percibían a medida que dominaban la lengua, lo que puede propiciar transferencias negativas al traducir.
 - **Fragmento original (p. 15):** «hemos entrevistado a los 43 estudiantes matriculados en el Grado en las asignaturas de Lengua C portugués en la modalidad presencial divididos en tres niveles de aprendizaje»
 - **Fragmento original (p. 15):** «tienen una percepción distorsionada de la distancia lingüística entre la lengua portuguesa y la lengua española lo cual puede favorecer la aparición de transferencias negativas en el proceso de traducción»
 - **Fragmento original (p. 15):** «Esta percepción de distancia lingüística es mínima en la fase inicial de aprendizaje y crece a medida que aumenta la competencia lingüística del estudiante.»
+- **Fragmento original (p. 21):** «hemos entrevistado a los 43 estudiantes hispanohablantes inscritos en la modalidad de enseñanza presencial»
+- **Fragmento original (p. 22):** «en el momento de responder el cuestionario»
+- **Fragmento original (p. 28):** «Una vez analizados los cuestionarios»
+- **Nota (corrección del 21 de diciembre de 2026):** la versión anterior decía «entrevistó». La fuente usa «entrevistado» (pp. 15 y 21), pero también «encuestas» (p. 15) y, al describir el método y los resultados, habla de responder y analizar cuestionarios (pp. 22 y 28). La monografía dice ahora que los datos proceden de un cuestionario y advierte que el artículo lo llama entrevista.
 - **Archivo y enlace:** `fuentes/diaz2017.pdf` · https://doi.org/10.26512/rhla.v16i1.1485
 
 ### C12 · Díaz Ferrero (2017), p. 34 · **TEXTUAL** (con paráfrasis previa)
@@ -128,7 +132,7 @@ Todos los fragmentos de este documento se comprobaron con un script contra el te
 - **Archivo y enlace:** `fuentes/longobardi2024.pdf`
 
 ### C16 · Briceño Nuñez (2024), sin paginación (Resumen, Metodología y Conclusiones) · paráfrasis
-- **Frase en la monografía:** Cuestionario y entrevistas a 50 personas de entre 18 y 38 años, reclutadas en centros educativos y escuelas de idiomas (el estudio no precisa si eran universitarias). La influencia del español fue la categoría que más pesó, seguida de los falsos amigos y las diferencias gramaticales; también hubo problemas de pronunciación y culturales. La muestra es pequeña y poco representativa.
+- **Frase en la monografía:** También estudió a hispanohablantes que aprenden portugués, como Díaz Ferrero (2017). Cuestionario y entrevistas a 50 personas de entre 18 y 38 años, captadas en centros educativos y escuelas de idiomas; el estudio no aclara si eran universitarias. La influencia del español fue la categoría que más pesó, seguida de los falsos amigos y las diferencias gramaticales; también hubo problemas de pronunciación y culturales. La muestra es pequeña y poco representativa.
 - **Fragmento original (Resumen):** «Se utilizó un cuestionario y entrevistas para recopilar datos sobre cinco categorías de interferencias»
 - **Fragmento original (Metodología):** «con una edad comprendida entre los 18 y 38 años, y que tienen el español como lengua materna»
 - **Fragmento original (Metodología):** «La muestra seleccionada para este estudio consistió en 50 aprendices de portugués, quienes fueron elegidos de manera aleatoria de instituciones educativas y centros de idiomas»
@@ -136,6 +140,17 @@ Todos los fragmentos de este documento se comprobaron con un script contra el te
 - **Fragmento original (Conclusiones):** «limitaciones, como el tamaño reducido de la muestra y la falta de representatividad de todos los estudiantes de español que aprenden portugués»
 - **Nota:** el apellido figura sin tilde («Nuñez») en el PDF y en Crossref; se mantiene así. La fuente no indica el género de la persona autora; el texto usa formas neutras («el estudio», «el propio trabajo»).
 - **Archivo y enlace:** `fuentes/briceno2024.pdf` · https://doi.org/10.47189/rcct.v24i43.687
+
+### C16b · Cierre del apartado 6.2 · síntesis (Díaz Ferrero, 2017, p. 27; Longobardi, 2024; Briceño Nuñez, 2024)
+- **Frase en la monografía:** Estos tres estudios no permiten afirmar lo mismo sobre los niveles avanzados. Solo Longobardi (2024) documenta errores que se mantienen en estudiantes que ya deberían tener un nivel C1 (ver C15). Díaz Ferrero (2017) no mide errores, sino percepciones: en la fase final, la mitad del alumnado cree que la cercanía puede causar errores de traducción aun con un nivel alto (p. 27). Briceño Nuñez (2024) no compara niveles y propone hacerlo en investigaciones futuras.
+- **Fragmento original (p. 27):** «En la fase final el 50% de los estudiantes considera que las falsas semejanzas pueden provocar errores de traducción incluso cuando el nivel de conocimiento lingüístico es elevado.»
+- **Archivo y enlace:** `fuentes/diaz2017.pdf`
+
+### C16c · Cierre del apartado 6.2 · Briceño Nuñez (2024), sin paginación (Conclusiones)
+- **Frase en la monografía:** Briceño Nuñez (2024) no compara niveles y propone hacerlo en investigaciones futuras.
+- **Fragmento original (Conclusiones):** «se requieren futuras investigaciones con muestras más amplias y que contemplen diferentes niveles de competencia lingüística»
+- **Nota (corrección del 21 de diciembre de 2026):** el cierre anterior afirmaba que los tres estudios mostraban que la transferencia negativa persiste más allá de los niveles iniciales. Contrastado con los PDF, solo Longobardi (2024) lo documenta con errores reales; Díaz Ferrero (2017) recoge opiniones del alumnado y Briceño Nuñez (2024) no distingue niveles. Se reescribió el cierre.
+- **Archivo y enlace:** `fuentes/briceno2024.pdf`
 
 ## 6.3 Estrategias metodológicas e intercomprensión
 
@@ -342,7 +357,7 @@ Todos los fragmentos de este documento se comprobaron con un script contra el te
 - **Archivo y enlace:** `fuentes/cretu2018.pdf`
 
 ### C48 · Creţu (2018), p. 432 · paráfrasis (interlengua)
-- **Frase en la monografía:** Su estudio permite conocer qué procesos mentales pone en marcha quien aprende un idioma nuevo.
+- **Frase en la monografía:** Las investigaciones sobre interlengua buscan averiguar qué procesos mentales se ponen en marcha cuando alguien aprende otra lengua.
 - **Fragmento original (p. 432):** «Los estudios sobre la interlengua intentan descubrir qué ocurre en la mente del aprendiz a la hora de aprender un nuevo idioma.»
 - **Archivo y enlace:** `fuentes/cretu2018.pdf`
 
@@ -385,14 +400,14 @@ Todos los fragmentos de este documento se comprobaron con un script contra el te
 | Fuente | Citas | Textuales |
 |---|---|---|
 | Bouffier et al. (2020) | C35, C36, C37, C38, C39, C43 | 0 |
-| Briceño Nuñez (2024) | C16 | 0 |
+| Briceño Nuñez (2024) | C16, C16b, C16c | 0 |
 | Calvo del Olmo et al. (2022) | C21 | 0 |
 | Carullo y Torre (2009) | C17, C18, C19 | 0 |
 | Creţu (2018) | C9, C10, C47, C48 | 1 |
-| Díaz Ferrero (2017) | C11, C12, C28, C45, C46 | 2 |
+| Díaz Ferrero (2017) | C11, C12, C16b, C28, C45, C46 | 2 |
 | Díaz Ferrero (2019) | C3, C4, C5 | 0 |
 | Dolas et al. (2022) | C40, C41, C42, C43 | 0 |
-| Longobardi (2024) | C13, C14, C15 | 0 |
+| Longobardi (2024) | C13, C14, C15, C16b | 0 |
 | Martín Gascueña y Sanmarco Bande (2020) | C1, C2, C49, C53 | 1 |
 | Mavrou (2017) | C32, C33, C34 | 0 |
 | Munteanu Colán (2007) | C22, C23, C24, C25 | 0 |
@@ -400,7 +415,7 @@ Todos los fragmentos de este documento se comprobaron con un script contra el te
 | Silva et al. (2024) | C20, C54 | 0 |
 | Sotolongo Oviedo y Helguera Veiga (2022) | C6, C7, C8, C44, C50, C51, C52, C53 | 1 |
 
-Total: 54 entradas de cita, 15 referencias y 5 citas textuales. Rothman (2011) aparece solo como fuente secundaria (C29).
+Total: 56 entradas de cita (C1 a C54, más C16b y C16c), 15 referencias y 5 citas textuales. Rothman (2011) aparece solo como fuente secundaria (C29).
 
 ## Comprobación automática
 
@@ -408,18 +423,18 @@ Resultado del script de comprobación del 21 de diciembre de 2026:
 
 - Referencias en la bibliografía: 15
 - Fuentes en fuentes.json: 15 (verificadas: 15), cada una con su PDF en `fuentes/`
-- Fragmentos de este documento hallados en su PDF: 109 de 109; en la página impresa indicada: 109 de 109
+- Fragmentos de este documento hallados en su PDF: 114 de 114; en la página impresa indicada: 114 de 114
 - Citas textuales en index.html: 5; con coincidencia exacta en la fuente: 5
 - Apariciones de cada referencia en el texto:
   - Bouffier et al. (2020): 4
-  - Briceño Nuñez (2024): 2
+  - Briceño Nuñez (2024): 3
   - Calvo del Olmo et al. (2022): 1
   - Carullo y Torre (2009): 2
   - Creţu (2018): 4
-  - Díaz Ferrero (2017): 6
+  - Díaz Ferrero (2017): 7
   - Díaz Ferrero (2019): 2
   - Dolas et al. (2022): 2
-  - Longobardi (2024): 3
+  - Longobardi (2024): 4
   - Martín Gascueña y Sanmarco Bande (2020): 4
   - Mavrou (2017): 3
   - Munteanu Colán (2007): 4
